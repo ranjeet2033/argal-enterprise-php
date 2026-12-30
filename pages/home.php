@@ -130,7 +130,7 @@
       foreach ($cards as [$href, $img, $title, $desc, $tag]): ?>
         <article class="argal-card overflow-hidden flex flex-col">
           <div class="relative overflow-hidden">
-            <img src="<?= h(site_url($img)) ?>" alt="<?= h($title) ?> — representative concept image" class="w-full h-44 object-cover" loading="lazy">
+            <img src="<?= h(site_url($img)) ?>" alt="<?= h($title) ?> — representative concept image" class="w-full h-44 object-cover" loading="lazy" decoding="async">
             <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#1E3A5F]/90 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider text-[#FDE68A] border border-white/15"><?= h($tag) ?></span>
           </div>
           <div class="p-5 flex-1 flex flex-col">

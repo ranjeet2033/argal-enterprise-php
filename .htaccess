@@ -32,10 +32,30 @@ RewriteRule .* - [F,L]
   Require all granted
 </FilesMatch>
 
+# Auto-serve WebP sibling when browser accepts WebP and .webp exists (zero template change)
+RewriteCond %{HTTP_ACCEPT} image/webp
+RewriteCond %{REQUEST_FILENAME} ^(.+)\.(jpe?g|png)$ [NC]
+RewriteCond %1.webp -f
+RewriteRule ^(.+)\.(jpe?g|png)$ $1.webp [T=image/webp,L]
+
 # Route all non-file, non-directory requests through front controller
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ index.php [QSA,L]
+
+# Long-term browser caching for static assets (LiteSpeed & Apache safe)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
 
 # Security headers & remove PHP version fingerprint
 <IfModule mod_headers.c>
@@ -46,3 +66,15 @@ RewriteRule ^ index.php [QSA,L]
   Header always unset X-Powered-By
   Header unset X-Powered-By
 </IfModule>
+
+# Static asset Cache-Control (top-level FilesMatch — safe on LiteSpeed & Apache)
+<FilesMatch "\.(webp|jpe?g|png|svg|ico|woff2)$">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </IfModule>
+</FilesMatch>
+<FilesMatch "\.(css|js)$">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=2592000"
+  </IfModule>
+</FilesMatch>

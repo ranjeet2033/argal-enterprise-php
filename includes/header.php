@@ -48,8 +48,15 @@ $ogLocale = $CURRENT_LANG === 'hi' ? 'hi_IN' : 'en_US';
   <meta name="twitter:title" content="<?= h($pageTitle) ?>">
   <meta name="twitter:description" content="<?= h($metaDesc) ?>">
   <meta name="twitter:image" content="<?= h(site_url($pageMeta['image'] ?? 'assets/images/campus.jpg')) ?>">
+  <link rel="dns-prefetch" href="//fonts.googleapis.com">
+  <link rel="dns-prefetch" href="//fonts.gstatic.com">
+  <link rel="dns-prefetch" href="//cdn.tailwindcss.com">
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <?php if ($route === '/'): ?>
+    <link rel="preload" as="image" href="<?= h(site_url('assets/images/campus.jpg')) ?>">
+  <?php endif; ?>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="<?= h(site_url('assets/css/style.css')) ?>">
@@ -92,7 +99,7 @@ $ogLocale = $CURRENT_LANG === 'hi' ? 'hi_IN' : 'en_US';
 <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 text-slate-800 shadow-sm">
   <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
     <a href="<?= h(site_url('/')) ?>" class="flex items-center gap-2.5 sm:gap-3 shrink-0 min-w-0">
-      <img src="<?= h(site_url('assets/images/argal-emblem.png')) ?>" alt="Argal Renewable Energy & Infrastructure Development Pvt. Ltd. logo" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 object-contain border border-[#F59E0B] shrink-0 shadow-sm">
+      <img src="<?= h(site_url('assets/images/argal-emblem.png')) ?>" alt="Argal Renewable Energy & Infrastructure Development Pvt. Ltd. logo" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 object-contain border border-[#F59E0B] shrink-0 shadow-sm" decoding="async">
       <div class="min-w-0 leading-tight">
         <div class="font-display font-extrabold text-[13px] sm:text-sm tracking-wide text-[#1E3A5F] leading-tight whitespace-nowrap">
           <span class="sm:hidden">ARGAL</span>

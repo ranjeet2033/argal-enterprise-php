@@ -103,7 +103,7 @@ function render_page_hero(
             <?php if ($image): ?>
               <div class="rounded-2xl overflow-hidden border border-white/20 bg-[#1E3A5F]/55 backdrop-blur-sm shadow-2xl">
                 <div class="relative">
-                  <img src="<?= h(site_url($image)) ?>" alt="<?= h($title) ?> — representative concept visual" class="w-full h-56 object-cover" loading="lazy">
+                  <img src="<?= h(site_url($image)) ?>" alt="<?= h($title) ?> — representative concept visual" class="w-full h-56 object-cover" loading="lazy" decoding="async">
                   <div class="absolute inset-0 bg-gradient-to-t from-[#162C47]/70 via-transparent to-transparent"></div>
                   <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] text-slate-100">
                     <span class="px-2.5 py-1 rounded-full bg-[#1E3A5F]/85 border border-white/20 font-medium">Representative Concept Visual</span>
@@ -221,7 +221,7 @@ function render_project_card(array $p): void
     ?>
     <article class="argal-card overflow-hidden flex flex-col">
       <div class="relative">
-        <img src="<?= h(site_url($p['image'] ?? 'assets/images/campus.jpg')) ?>" alt="<?= h($p['name']) ?> — representative concept image" class="w-full h-44 object-cover" loading="lazy">
+        <img src="<?= h(site_url($p['image'] ?? 'assets/images/campus.jpg')) ?>" alt="<?= h($p['name']) ?> — representative concept image" class="w-full h-44 object-cover" loading="lazy" decoding="async">
         <span class="absolute top-3 left-3 placeholder-pill"><?= h(strtoupper($p['status'] ?? $p['project_status'] ?? 'PROPOSED')) ?></span>
       </div>
       <div class="p-5 flex-1 flex flex-col">
@@ -242,7 +242,7 @@ function render_service_grid(array $items): void
       <?php foreach ($items as $it): ?>
         <article class="argal-card overflow-hidden flex flex-col">
           <?php if (!empty($it['image'])): ?>
-            <img src="<?= h(site_url($it['image'])) ?>" alt="<?= h($it['title']) ?> — representative visual" class="w-full h-40 object-cover" loading="lazy">
+            <img src="<?= h(site_url($it['image'])) ?>" alt="<?= h($it['title']) ?> — representative visual" class="w-full h-40 object-cover" loading="lazy" decoding="async">
           <?php endif; ?>
           <div class="p-5 flex-1 flex flex-col">
             <h3 class="font-display font-bold text-base text-slate-900"><?= h($it['title']) ?></h3>
