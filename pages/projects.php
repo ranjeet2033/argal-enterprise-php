@@ -36,7 +36,7 @@ foreach (($cms['projects'] ?? []) as $pr) {
         'category' => $pr['category'] ?? 'Solar',
         'technology' => $pr['category'] ?? 'Solar',
         'status' => $pr['status'] ?? 'Proposed',
-        'location' => $pr['location'] ?? '[Editable Placeholder]',
+        'location' => $pr['location'] ?? 'Location to be confirmed',
         'country' => $pr['country'] ?? 'India',
         'capacity' => $pr['capacity'] ?? '[Pending Verification]',
         'description' => $pr['description'] ?? '',

@@ -1,7 +1,7 @@
-<section class="bg-[#071321] text-white py-14">
+<section class="bg-gradient-to-r from-[#1E3A5F] to-[#264D73] text-white py-14">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <h1 class="font-display font-extrabold text-3xl sm:text-4xl">Contact Us &amp; Careers</h1>
-    <p class="mt-2 text-sm text-[#A5B2BF]">Official Email: <?= h($cms['companyEmail']) ?> | Phone &amp; Address: Editable CMS Placeholders</p>
+    <p class="mt-2 text-sm text-slate-200">Official Email: <?= h($cms['companyEmail']) ?> | Phone: +91 7580800036, +91 7509835075 | CIN: U42201MP2026PTC088807</p>
   </div>
 </section>
 <section class="bg-[#F3F6F8] py-14">
