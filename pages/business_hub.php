@@ -23,7 +23,7 @@ $hubs = [
 ];
 ?>
 <section class="bg-[#F1F5F9] py-14 sm:py-16">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
     <?php foreach ($hubs as [$url, $img, $title, $desc]): ?>
       <a href="<?= h(site_url($url)) ?>" class="argal-card overflow-hidden flex flex-col">
         <img src="<?= h(site_url($img)) ?>" alt="<?= h($title) ?> — representative concept visual" class="w-full h-44 object-cover" loading="lazy">

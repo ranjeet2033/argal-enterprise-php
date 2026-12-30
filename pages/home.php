@@ -119,7 +119,7 @@
         'Four Core Pillars Built for Energy & Infrastructure Scale',
         'Representative sector imagery illustrates engineering scope across renewable generation, power evacuation, civil infrastructure, and proposed technology frameworks.'
     ); ?>
-    <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <div class="mt-8 sm:mt-10 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
       <?php
       $cards = [
         ['/business/renewable-energy', 'assets/images/solar_wind.jpg', 'Renewable Energy', 'Utility-scale Solar, Wind, BESS, Hybrid, RTC/FDRE, Pumped Storage & Green Hydrogen.', 'Sector 01'],
@@ -128,16 +128,16 @@
         ['/technology', 'assets/images/bess.jpg', 'Technology Divisions', 'Seven proposed divisions spanning Intelligence, Energy 24x7, Circular, Water, InfraTech & Risk.', 'Proposed'],
       ];
       foreach ($cards as [$href, $img, $title, $desc, $tag]): ?>
-        <article class="argal-card overflow-hidden flex flex-col">
+        <article class="argal-card overflow-hidden flex flex-col min-w-0">
           <div class="relative overflow-hidden">
-            <img src="<?= h(site_url($img)) ?>" alt="<?= h($title) ?> — representative concept image" class="w-full h-44 object-cover" loading="lazy" decoding="async">
-            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#1E3A5F]/90 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider text-[#FDE68A] border border-white/15"><?= h($tag) ?></span>
+            <img src="<?= h(site_url($img)) ?>" alt="<?= h($title) ?> — representative concept image" class="w-full h-28 sm:h-44 object-cover" loading="lazy" decoding="async">
+            <span class="absolute top-2 left-2 sm:top-3 sm:left-3 px-2 sm:px-2.5 py-0.5 rounded-full bg-[#1E3A5F]/90 backdrop-blur-sm text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#FDE68A] border border-white/15"><?= h($tag) ?></span>
           </div>
-          <div class="p-5 flex-1 flex flex-col">
-            <h3 class="font-display font-bold text-lg text-slate-900"><?= h($title) ?></h3>
-            <p class="mt-2 text-xs text-slate-600 leading-relaxed flex-1"><?= h($desc) ?></p>
-            <a href="<?= h(site_url($href)) ?>" class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-amber-700 hover:text-amber-800">
-              Explore Sector <span aria-hidden="true">→</span>
+          <div class="p-3 sm:p-5 flex-1 flex flex-col">
+            <h3 class="font-display font-bold text-sm sm:text-lg text-slate-900 leading-snug"><?= h($title) ?></h3>
+            <p class="mt-1.5 sm:mt-2 text-[11px] sm:text-xs text-slate-600 leading-relaxed flex-1 line-clamp-3 sm:line-clamp-none"><?= h($desc) ?></p>
+            <a href="<?= h(site_url($href)) ?>" class="mt-3 sm:mt-4 inline-flex items-center gap-1 text-[11px] sm:text-xs font-bold text-amber-700 hover:text-amber-800">
+              Explore <span class="hidden sm:inline">Sector </span><span aria-hidden="true">→</span>
             </a>
           </div>
         </article>
@@ -165,7 +165,7 @@
       <!-- Desktop Horizontal Connecting Gradient Line -->
       <div class="hidden lg:block absolute top-6 left-[8%] right-[8%] h-0.5 bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#F59E0B] opacity-60" aria-hidden="true"></div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
+      <div class="grid grid-cols-2 lg:grid-cols-6 gap-2.5 sm:gap-4">
         <?php
         $stages = [
           ['01', 'Pre-Dev', 'Concept', 'Feasibility, resource & site screening'],
@@ -178,14 +178,14 @@
         foreach ($stages as $idx => [$num, $tag, $stTitle, $stDesc]):
             $dotCls = ($idx % 2 === 0) ? 'bg-[#F59E0B] text-slate-950 shadow-amber-500/25' : 'bg-[#14B8A6] text-slate-950 shadow-teal-500/25';
             ?>
-          <div class="relative flex flex-col items-start lg:items-center lg:text-center">
-            <div class="relative z-10 w-12 h-12 rounded-2xl <?= $dotCls ?> font-display font-extrabold text-sm flex items-center justify-center shadow-lg mb-4 border-4 border-[#F1F5F9]">
+          <div class="relative flex flex-col items-start lg:items-center lg:text-center min-w-0">
+            <div class="relative z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl <?= $dotCls ?> font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shadow-lg mb-2.5 sm:mb-4 border-4 border-[#F1F5F9]">
               <?= h($num) ?>
             </div>
-            <div class="argal-card w-full p-4 flex-1 flex flex-col lg:items-center">
-              <span class="px-2 py-0.5 rounded-full bg-slate-100 text-[10px] font-bold uppercase tracking-wider text-slate-500"><?= h($tag) ?></span>
-              <div class="mt-2 font-display font-bold text-sm text-slate-900"><?= h($stTitle) ?></div>
-              <p class="mt-1.5 text-[11px] text-slate-600 leading-relaxed"><?= h($stDesc) ?></p>
+            <div class="argal-card w-full p-3 sm:p-4 flex-1 flex flex-col lg:items-center min-w-0">
+              <span class="px-2 py-0.5 rounded-full bg-slate-100 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-slate-500 self-start lg:self-center"><?= h($tag) ?></span>
+              <div class="mt-1.5 sm:mt-2 font-display font-bold text-xs sm:text-sm text-slate-900 break-words"><?= h($stTitle) ?></div>
+              <p class="mt-1 sm:mt-1.5 text-[10px] sm:text-[11px] text-slate-600 leading-relaxed"><?= h($stDesc) ?></p>
             </div>
           </div>
         <?php endforeach; ?>
@@ -230,7 +230,7 @@
       <a href="<?= h(site_url('/technology')) ?>" class="text-xs font-bold text-teal-700 hover:text-teal-800 whitespace-nowrap">View All Divisions →</a>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
       <?php
       $techDivs = [
         ['/technology/argal-intelligence', 'Argal Intelligence', 'Predictive analytics & operations decision-support concept.'],
@@ -242,20 +242,20 @@
         ['/technology/argal-risk-intelligence', 'Argal Risk Intelligence', 'Structured project risk & governance analytics concept.'],
       ];
       foreach ($techDivs as [$tUrl, $tName, $tDesc]): ?>
-        <a href="<?= h(site_url($tUrl)) ?>" class="argal-card group p-5 flex flex-col bg-[#F8FAFC]">
-          <span class="placeholder-pill self-start">Proposed · Concept</span>
-          <h3 class="mt-3 font-display font-bold text-base text-slate-900 group-hover:text-teal-700 transition"><?= h($tName) ?></h3>
-          <p class="mt-1.5 text-xs text-slate-600 leading-relaxed flex-1"><?= h($tDesc) ?></p>
-          <span class="mt-4 text-xs font-semibold text-amber-700">Explore Division →</span>
+        <a href="<?= h(site_url($tUrl)) ?>" class="argal-card group p-3 sm:p-5 flex flex-col bg-[#F8FAFC] min-w-0">
+          <span class="placeholder-pill self-start !text-[9px] sm:!text-[11px] !px-2 !py-0.5">Proposed</span>
+          <h3 class="mt-2 sm:mt-3 font-display font-bold text-[13px] sm:text-base text-slate-900 group-hover:text-teal-700 transition leading-snug break-words"><?= h($tName) ?></h3>
+          <p class="mt-1 sm:mt-1.5 text-[11px] sm:text-xs text-slate-600 leading-relaxed flex-1"><?= h($tDesc) ?></p>
+          <span class="mt-2.5 sm:mt-4 text-[11px] sm:text-xs font-semibold text-amber-700">Explore →</span>
         </a>
       <?php endforeach; ?>
-      <a href="<?= h(site_url('/partnerships')) ?>" class="p-5 rounded-xl bg-gradient-to-br from-amber-50 to-teal-50 border border-amber-300/80 hover:border-amber-500 transition flex flex-col justify-between shadow-sm">
+      <a href="<?= h(site_url('/partnerships')) ?>" class="p-3 sm:p-5 rounded-xl bg-gradient-to-br from-amber-50 to-teal-50 border border-amber-300/80 hover:border-amber-500 transition flex flex-col justify-between shadow-sm min-w-0">
         <div>
-          <div class="text-[10px] font-bold uppercase tracking-widest text-amber-800">Collaborate</div>
-          <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Technology &amp; R&amp;D Partnerships</h3>
-          <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">Partner with us on OEM solutions, SCADA, energy storage, and engineering innovation.</p>
+          <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-amber-800">Collaborate</div>
+          <h3 class="mt-1.5 sm:mt-2 font-display font-bold text-[13px] sm:text-lg text-[#1E3A5F] leading-snug">Tech &amp; R&amp;D Partnerships</h3>
+          <p class="mt-1 sm:mt-1.5 text-[11px] sm:text-xs text-slate-700 leading-relaxed">Partner on OEM solutions, SCADA, storage &amp; innovation.</p>
         </div>
-        <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-amber-800">Start a Conversation →</span>
+        <span class="mt-2.5 sm:mt-4 inline-flex items-center gap-1 text-[11px] sm:text-xs font-bold text-amber-800">Connect →</span>
       </a>
     </div>
   </div>
@@ -269,7 +269,7 @@
         'Governance, Safety, Quality & Sustainability',
         'Every project framework embeds disciplined oversight, worker safety, documented QA/QC checks, and long-term environmental responsibility.'
     ); ?>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
       <?php
       $pillars = [
         ['/about/governance-management', 'Corporate Governance', 'Board oversight, ethical procurement, transparent SPV accountability, and compliance discipline.'],
@@ -278,11 +278,11 @@
         ['/about/esg-sustainability', 'ESG & Sustainability', 'Clean-energy transition, water efficiency, worker welfare, and inclusive community focus.'],
       ];
       foreach ($pillars as [$pUrl, $pTitle, $pDesc]): ?>
-        <a href="<?= h(site_url($pUrl)) ?>" class="argal-card p-6 flex flex-col">
-          <div class="w-10 h-1 rounded-full bg-gradient-to-r from-[#F59E0B] to-[#14B8A6]"></div>
-          <h3 class="mt-4 font-display font-bold text-base text-slate-900"><?= h($pTitle) ?></h3>
-          <p class="mt-2 text-xs text-slate-600 leading-relaxed flex-1"><?= h($pDesc) ?></p>
-          <span class="mt-4 text-xs font-bold text-amber-700">Learn More →</span>
+        <a href="<?= h(site_url($pUrl)) ?>" class="argal-card p-3.5 sm:p-6 flex flex-col min-w-0">
+          <div class="w-8 sm:w-10 h-1 rounded-full bg-gradient-to-r from-[#F59E0B] to-[#14B8A6]"></div>
+          <h3 class="mt-3 sm:mt-4 font-display font-bold text-[13px] sm:text-base text-slate-900 leading-snug"><?= h($pTitle) ?></h3>
+          <p class="mt-1.5 sm:mt-2 text-[11px] sm:text-xs text-slate-600 leading-relaxed flex-1"><?= h($pDesc) ?></p>
+          <span class="mt-3 sm:mt-4 text-[11px] sm:text-xs font-bold text-amber-700">Learn More →</span>
         </a>
       <?php endforeach; ?>
     </div>
@@ -303,41 +303,41 @@
       </a>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="grid grid-cols-2 gap-3 sm:gap-6">
       <!-- Anil Argal -->
-      <article class="argal-card p-6 sm:p-8 flex flex-col gap-5">
-        <div class="flex items-start gap-4">
-          <div class="w-16 h-16 rounded-2xl bg-[#1E3A5F] border-2 border-[#F59E0B] flex items-center justify-center font-display font-extrabold text-xl text-[#FDE68A] shrink-0 shadow-md">AA</div>
+      <article class="argal-card p-3.5 sm:p-8 flex flex-col gap-3 sm:gap-5 min-w-0">
+        <div class="flex flex-col sm:flex-row sm:items-start gap-2.5 sm:gap-4">
+          <div class="w-11 h-11 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-[#1E3A5F] border-2 border-[#F59E0B] flex items-center justify-center font-display font-extrabold text-sm sm:text-xl text-[#FDE68A] shrink-0 shadow-md">AA</div>
           <div class="min-w-0">
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[10px] font-bold uppercase tracking-wider">Founder · CMD · CEO</span>
-            <h3 class="mt-2 font-display font-extrabold text-xl text-slate-900 leading-tight">Anil Argal</h3>
-            <div class="text-xs text-slate-500 mt-0.5">Founder, Chairman, Managing Director &amp; Chief Executive Officer</div>
+            <span class="inline-block px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider">CMD · CEO</span>
+            <h3 class="mt-1.5 sm:mt-2 font-display font-extrabold text-sm sm:text-xl text-slate-900 leading-tight">Anil Argal</h3>
+            <div class="text-[10px] sm:text-xs text-slate-500 mt-0.5 leading-snug">Founder, Chairman, MD &amp; CEO</div>
           </div>
         </div>
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed flex-1">
+        <p class="text-[11px] sm:text-sm text-slate-600 leading-relaxed flex-1 line-clamp-4 sm:line-clamp-none">
           Entrepreneur and renewable energy leader with approximately 12 years of experience across solar EPC, project execution, business development, and infrastructure. Holds a B.Tech in Civil Engineering and an MBA with specialization in Sustainability and Renewable Energy.
         </p>
-        <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
-          <span class="text-slate-500">B.Tech (Civil) · MBA (Sustainability &amp; RE)</span>
+        <div class="pt-2.5 sm:pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-3 text-[10px] sm:text-xs">
+          <span class="hidden sm:inline text-slate-500">B.Tech (Civil) · MBA (Sustainability &amp; RE)</span>
           <a href="<?= h(site_url('/about/chairman-message')) ?>" class="font-bold text-amber-700 hover:underline">Read Message →</a>
         </div>
       </article>
 
       <!-- Pinky Argal -->
-      <article class="argal-card p-6 sm:p-8 flex flex-col gap-5">
-        <div class="flex items-start gap-4">
-          <div class="w-16 h-16 rounded-2xl bg-[#1E3A5F] border-2 border-[#14B8A6] flex items-center justify-center font-display font-extrabold text-xl text-[#5EEAD4] shrink-0 shadow-md">PA</div>
+      <article class="argal-card p-3.5 sm:p-8 flex flex-col gap-3 sm:gap-5 min-w-0">
+        <div class="flex flex-col sm:flex-row sm:items-start gap-2.5 sm:gap-4">
+          <div class="w-11 h-11 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-[#1E3A5F] border-2 border-[#14B8A6] flex items-center justify-center font-display font-extrabold text-sm sm:text-xl text-[#5EEAD4] shrink-0 shadow-md">PA</div>
           <div class="min-w-0">
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[10px] font-bold uppercase tracking-wider">Board of Directors</span>
-            <h3 class="mt-2 font-display font-extrabold text-xl text-slate-900 leading-tight">Pinky Argal</h3>
-            <div class="text-xs text-slate-500 mt-0.5">Director – Board of Directors</div>
+            <span class="inline-block px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider">Director</span>
+            <h3 class="mt-1.5 sm:mt-2 font-display font-extrabold text-sm sm:text-xl text-slate-900 leading-tight">Pinky Argal</h3>
+            <div class="text-[10px] sm:text-xs text-slate-500 mt-0.5 leading-snug">Director – Board of Directors</div>
           </div>
         </div>
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed flex-1">
+        <p class="text-[11px] sm:text-sm text-slate-600 leading-relaxed flex-1 line-clamp-4 sm:line-clamp-none">
           Serves as a Director on the Board of Argal Renewable Energy &amp; Infrastructure Development Pvt. Ltd., contributing to corporate governance, long-term vision, organizational development, and strategic business growth.
         </p>
-        <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
-          <span class="text-slate-500">Corporate Governance &amp; Strategy</span>
+        <div class="pt-2.5 sm:pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-3 text-[10px] sm:text-xs">
+          <span class="hidden sm:inline text-slate-500">Corporate Governance &amp; Strategy</span>
           <a href="<?= h(site_url('/about/board-leadership')) ?>" class="font-bold text-teal-700 hover:underline">View Profile →</a>
         </div>
       </article>
@@ -377,22 +377,22 @@
 </section>
 
 <!-- Institutional & Global Strip -->
-<section class="bg-[#F8FAFC] text-slate-900 py-14 border-t border-slate-200">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
-    <a href="<?= h(site_url('/government-institutional')) ?>" class="argal-card p-6">
-      <div class="text-[11px] font-bold uppercase tracking-widest text-amber-700">Public Sector</div>
-      <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Government &amp; PSU</h3>
-      <p class="mt-2 text-xs text-slate-600 leading-relaxed">Structured engagement for ministries, PSUs, DISCOMs, tendering agencies &amp; PPP authorities.</p>
+<section class="bg-[#F8FAFC] text-slate-900 py-10 sm:py-14 border-t border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-6">
+    <a href="<?= h(site_url('/government-institutional')) ?>" class="argal-card p-3.5 sm:p-6 min-w-0">
+      <div class="text-[9px] sm:text-[11px] font-bold uppercase tracking-widest text-amber-700">Public Sector</div>
+      <h3 class="mt-1.5 sm:mt-2 font-display font-bold text-sm sm:text-lg text-[#1E3A5F] leading-snug">Government &amp; PSU</h3>
+      <p class="mt-1.5 sm:mt-2 text-[11px] sm:text-xs text-slate-600 leading-relaxed">Structured engagement for ministries, PSUs, DISCOMs, tendering agencies &amp; PPP authorities.</p>
     </a>
-    <a href="<?= h(site_url('/investors')) ?>" class="argal-card p-6">
-      <div class="text-[11px] font-bold uppercase tracking-widest text-teal-700">Capital &amp; SPVs</div>
-      <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Investors &amp; Financing</h3>
-      <p class="mt-2 text-xs text-slate-600 leading-relaxed">Equity/debt structuring, project SPV governance &amp; institutional co-development dialogue.</p>
+    <a href="<?= h(site_url('/investors')) ?>" class="argal-card p-3.5 sm:p-6 min-w-0">
+      <div class="text-[9px] sm:text-[11px] font-bold uppercase tracking-widest text-teal-700">Capital &amp; SPVs</div>
+      <h3 class="mt-1.5 sm:mt-2 font-display font-bold text-sm sm:text-lg text-[#1E3A5F] leading-snug">Investors &amp; Financing</h3>
+      <p class="mt-1.5 sm:mt-2 text-[11px] sm:text-xs text-slate-600 leading-relaxed">Equity/debt structuring, project SPV governance &amp; institutional co-development dialogue.</p>
     </a>
-    <a href="<?= h(site_url('/global-presence')) ?>" class="argal-card p-6">
-      <div class="text-[11px] font-bold uppercase tracking-widest text-amber-700">Target Corridors</div>
-      <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Global Presence</h3>
-      <p class="mt-2 text-xs text-slate-600 leading-relaxed">India home market alongside target Africa, Middle East &amp; Asia evaluation corridors.</p>
+    <a href="<?= h(site_url('/global-presence')) ?>" class="argal-card p-3.5 sm:p-6 col-span-2 md:col-span-1 min-w-0">
+      <div class="text-[9px] sm:text-[11px] font-bold uppercase tracking-widest text-amber-700">Target Corridors</div>
+      <h3 class="mt-1.5 sm:mt-2 font-display font-bold text-sm sm:text-lg text-[#1E3A5F] leading-snug">Global Presence</h3>
+      <p class="mt-1.5 sm:mt-2 text-[11px] sm:text-xs text-slate-600 leading-relaxed">India home market alongside target Africa, Middle East &amp; Asia evaluation corridors.</p>
     </a>
   </div>
 </section>

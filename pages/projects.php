@@ -162,7 +162,7 @@ render_page_hero(
     </form>
 
     <!-- Results Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
       <?php if (empty($filtered)): ?>
         <div class="md:col-span-2 lg:col-span-3 bg-white border border-slate-200 rounded-xl p-10 text-center space-y-3">
           <div class="font-display font-bold text-lg text-slate-900">No Approved Project Records Match These Filters</div>

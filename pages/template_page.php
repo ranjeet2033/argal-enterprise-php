@@ -122,7 +122,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
               <?php elseif ($bt === 'process_flow'): ?>
                 <div class="bg-gradient-to-br from-[#1E3A5F] to-[#264D73] text-white border border-white/15 rounded-xl p-6 sm:p-8">
                   <?php render_section_heading('Lifecycle Process', (string) $sec['heading'], null, true); ?>
-                  <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                  <div class="mt-5 grid grid-cols-2 lg:grid-cols-5 gap-2.5 sm:gap-3">
                     <?php
                     $steps = array_filter(array_map('trim', preg_split('/\r?\n/', $bodyText) ?: []));
                     foreach ($steps as $idx => $step):
@@ -140,7 +140,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
               <?php elseif ($bt === 'feature_grid'): ?>
                 <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
                   <?php render_section_heading('Capabilities & Scope', (string) $sec['heading']); ?>
-                  <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="mt-5 grid grid-cols-2 gap-2.5 sm:gap-4">
                     <?php
                     $lines = array_filter(array_map('trim', preg_split('/\r?\n/', $bodyText) ?: []));
                     foreach ($lines as $line):
@@ -178,7 +178,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
         <?php else: ?>
           <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
             <?php render_section_heading('Overview & Scope', $pageMeta['title'], 'Prepared for: ' . $pageMeta['audience']); ?>
-            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="mt-6 grid grid-cols-2 gap-2.5 sm:gap-4">
               <?php foreach ($pageMeta['sections'] as $idx => $secName): ?>
                 <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
                   <div class="text-[10px] font-bold uppercase tracking-widest text-amber-700">Section <?= sprintf('%02d', $idx + 1) ?></div>
@@ -273,7 +273,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
             <div class="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
               <?php render_section_heading('Downloads Library', 'Corporate Documents & Approved Resources'); ?>
               <?php if (!empty($resRows)): ?>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                <div class="grid grid-cols-2 gap-2.5 sm:gap-4 text-xs">
                   <?php foreach ($resRows as $rr): ?>
                     <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
                       <div class="text-[10px] font-bold uppercase text-amber-700"><?= h($rr['resource_category']) ?></div>
@@ -283,7 +283,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
                   <?php endforeach; ?>
                 </div>
               <?php else: ?>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                <div class="grid grid-cols-2 gap-2.5 sm:gap-4 text-xs">
                   <?php foreach ($placeholders as [$pTitle, $pNote]): ?>
                     <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
                       <span class="placeholder-pill">Pending Upload</span>
@@ -319,7 +319,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
                 if ($li !== '' && str_starts_with($li, 'https://')) $siteLinkedIn = $li;
             } catch (Throwable $e) {}
             ?>
-            <div class="bg-white border border-slate-200 rounded-xl p-6 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+            <div class="bg-white border border-slate-200 rounded-xl p-4 sm:p-6 grid grid-cols-2 gap-2.5 sm:gap-4 text-xs">
               <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
                 <div class="font-bold text-slate-900 uppercase tracking-wider text-[10px]"><?= h(t('officialEmailLabel')) ?></div>
                 <a href="mailto:<?= h($cms['companyEmail']) ?>" class="mt-1 block font-semibold text-amber-700 break-all"><?= h($cms['companyEmail']) ?></a>

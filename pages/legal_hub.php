@@ -21,7 +21,7 @@ $docs = [
 ];
 ?>
 <section class="bg-[#F1F5F9] py-14">
-  <div class="max-w-5xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 grid grid-cols-2 gap-3 sm:gap-6">
     <?php foreach ($docs as [$url, $title, $desc]): ?>
       <a href="<?= h(site_url($url)) ?>" class="argal-card p-6 flex flex-col">
         <span class="placeholder-pill self-start">Draft · Pending Legal Review</span>

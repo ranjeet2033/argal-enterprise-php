@@ -24,7 +24,7 @@ $gallery = [
 <section class="bg-[#F1F5F9] py-14">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <?php render_section_heading('Visual Library', 'Sector Concept Imagery', 'None of the visuals below depict completed, awarded, or operational Argal assets unless explicitly labelled otherwise.'); ?>
-    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="mt-8 grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
       <?php foreach ($gallery as [$src, $title, $cat, $caption]): ?>
         <figure class="argal-card overflow-hidden flex flex-col">
           <div class="relative">

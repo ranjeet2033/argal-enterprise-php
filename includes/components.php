@@ -202,12 +202,12 @@ function render_related_pages(array $relatedPaths, array $allRoutes): void
     <section class="bg-white py-14 border-t border-slate-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
         <?php render_section_heading('Explore Related', 'Connected Capabilities & Pages'); ?>
-        <div class="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="mt-6 sm:mt-7 grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
           <?php foreach ($cards as $c): ?>
-            <a href="<?= h(site_url($c['route'])) ?>" class="argal-card group p-5 flex flex-col">
-              <div class="text-[10px] font-bold uppercase tracking-wider text-amber-700"><?= h($c['section']) ?></div>
-              <div class="mt-1.5 font-display font-bold text-sm text-slate-900 group-hover:text-amber-700 transition leading-snug"><?= h($c['title']) ?></div>
-              <div class="mt-auto pt-4 text-xs font-semibold text-slate-600 group-hover:text-amber-700">Explore →</div>
+            <a href="<?= h(site_url($c['route'])) ?>" class="argal-card group p-3 sm:p-5 flex flex-col min-w-0">
+              <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-amber-700"><?= h($c['section']) ?></div>
+              <div class="mt-1 sm:mt-1.5 font-display font-bold text-xs sm:text-sm text-slate-900 group-hover:text-amber-700 transition leading-snug break-words"><?= h($c['title']) ?></div>
+              <div class="mt-auto pt-2.5 sm:pt-4 text-[11px] sm:text-xs font-semibold text-slate-600 group-hover:text-amber-700">Explore →</div>
             </a>
           <?php endforeach; ?>
         </div>
@@ -219,17 +219,17 @@ function render_related_pages(array $relatedPaths, array $allRoutes): void
 function render_project_card(array $p): void
 {
     ?>
-    <article class="argal-card overflow-hidden flex flex-col">
+    <article class="argal-card overflow-hidden flex flex-col min-w-0">
       <div class="relative">
-        <img src="<?= h(site_url($p['image'] ?? 'assets/images/campus.jpg')) ?>" alt="<?= h($p['name']) ?> — representative concept image" class="w-full h-44 object-cover" loading="lazy" decoding="async">
-        <span class="absolute top-3 left-3 placeholder-pill"><?= h(strtoupper($p['status'] ?? $p['project_status'] ?? 'PROPOSED')) ?></span>
+        <img src="<?= h(site_url($p['image'] ?? 'assets/images/campus.jpg')) ?>" alt="<?= h($p['name']) ?> — representative concept image" class="w-full h-28 sm:h-44 object-cover" loading="lazy" decoding="async">
+        <span class="absolute top-2 left-2 sm:top-3 sm:left-3 placeholder-pill !text-[9px] sm:!text-[11px] !px-2 !py-0.5"><?= h(strtoupper($p['status'] ?? $p['project_status'] ?? 'PROPOSED')) ?></span>
       </div>
-      <div class="p-5 flex-1 flex flex-col">
-        <div class="text-[10px] font-bold uppercase tracking-wider text-amber-700"><?= h((string)($p['category'] ?? 'Energy')) ?> · <?= h((string)($p['country'] ?? 'India')) ?></div>
-        <h3 class="mt-1.5 font-display font-bold text-base text-slate-900 leading-snug"><?= h($p['name']) ?></h3>
-        <div class="text-xs text-slate-500 mt-1"><?= h((string)($p['capacity'] ?? $p['capacity_label'] ?? '')) ?></div>
-        <p class="mt-2.5 text-xs text-slate-600 leading-relaxed flex-1"><?= h((string)($p['description'] ?? '')) ?></p>
-        <a href="<?= h(site_url('/projects/' . ($p['id'] ?? $p['slug'] ?? ''))) ?>" class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-amber-700 hover:underline">View Project Brief <span aria-hidden="true">→</span></a>
+      <div class="p-3 sm:p-5 flex-1 flex flex-col">
+        <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-amber-700"><?= h((string)($p['category'] ?? 'Energy')) ?> · <?= h((string)($p['country'] ?? 'India')) ?></div>
+        <h3 class="mt-1 sm:mt-1.5 font-display font-bold text-[13px] sm:text-base text-slate-900 leading-snug break-words"><?= h($p['name']) ?></h3>
+        <div class="text-[10px] sm:text-xs text-slate-500 mt-0.5 sm:mt-1"><?= h((string)($p['capacity'] ?? $p['capacity_label'] ?? '')) ?></div>
+        <p class="mt-1.5 sm:mt-2.5 text-[11px] sm:text-xs text-slate-600 leading-relaxed flex-1 line-clamp-3 sm:line-clamp-none"><?= h((string)($p['description'] ?? '')) ?></p>
+        <a href="<?= h(site_url('/projects/' . ($p['id'] ?? $p['slug'] ?? ''))) ?>" class="mt-3 sm:mt-4 inline-flex items-center gap-1 text-[11px] sm:text-xs font-bold text-amber-700 hover:underline">View Brief <span aria-hidden="true">→</span></a>
       </div>
     </article>
     <?php
@@ -238,16 +238,16 @@ function render_project_card(array $p): void
 function render_service_grid(array $items): void
 {
     ?>
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
       <?php foreach ($items as $it): ?>
-        <article class="argal-card overflow-hidden flex flex-col">
+        <article class="argal-card overflow-hidden flex flex-col min-w-0">
           <?php if (!empty($it['image'])): ?>
-            <img src="<?= h(site_url($it['image'])) ?>" alt="<?= h($it['title']) ?> — representative visual" class="w-full h-40 object-cover" loading="lazy" decoding="async">
+            <img src="<?= h(site_url($it['image'])) ?>" alt="<?= h($it['title']) ?> — representative visual" class="w-full h-28 sm:h-40 object-cover" loading="lazy" decoding="async">
           <?php endif; ?>
-          <div class="p-5 flex-1 flex flex-col">
-            <h3 class="font-display font-bold text-base text-slate-900"><?= h($it['title']) ?></h3>
-            <p class="mt-2 text-xs text-slate-600 flex-1 leading-relaxed"><?= h($it['desc']) ?></p>
-            <a href="<?= h(site_url($it['url'])) ?>" class="mt-4 text-xs font-bold text-amber-700 hover:underline">Explore →</a>
+          <div class="p-3 sm:p-5 flex-1 flex flex-col">
+            <h3 class="font-display font-bold text-[13px] sm:text-base text-slate-900 leading-snug break-words"><?= h($it['title']) ?></h3>
+            <p class="mt-1.5 sm:mt-2 text-[11px] sm:text-xs text-slate-600 flex-1 leading-relaxed"><?= h($it['desc']) ?></p>
+            <a href="<?= h(site_url($it['url'])) ?>" class="mt-3 sm:mt-4 text-[11px] sm:text-xs font-bold text-amber-700 hover:underline">Explore →</a>
           </div>
         </article>
       <?php endforeach; ?>
