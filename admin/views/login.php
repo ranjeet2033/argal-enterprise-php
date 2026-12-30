@@ -72,11 +72,7 @@ admin_render_layout('Sign In', 'login', null, function () use ($loginError): voi
             <button type="submit" class="w-full py-3 rounded-lg bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold text-sm transition min-h-[46px]">Sign In Securely →</button>
           </form>
 
-          <div class="mt-6 p-3.5 rounded-lg bg-[#F1F5F9] border border-slate-200 text-[11px] text-slate-600 leading-relaxed">
-            <strong>First-time setup (no default password):</strong><br>
-            <code class="text-[10px] text-slate-800">php database/create_super_admin.php &lt;email&gt; &lt;password&gt;</code>
-          </div>
-          <a href="<?= h(BASE_URL ?: '/') ?>/" class="mt-4 inline-block text-xs font-semibold text-amber-700 hover:underline">← Back to Public Website</a>
+          <a href="<?= h(BASE_URL ?: '/') ?>/" class="mt-6 inline-block text-xs font-semibold text-amber-700 hover:underline">← Back to Public Website</a>
         </div>
       </div>
     </div>
