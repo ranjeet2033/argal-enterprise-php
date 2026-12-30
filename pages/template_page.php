@@ -128,10 +128,10 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
                     foreach ($steps as $idx => $step):
                         $sp = explode('|', $step, 2);
                         ?>
-                      <div class="relative p-3.5 rounded-lg bg-white/10 border border-white/20 hover:border-[#F59E0B] transition">
-                        <div class="font-display font-bold text-xs text-[#FDE68A]"><?= h($sp[0]) ?></div>
+                      <div class="relative p-3 sm:p-3.5 rounded-lg bg-white/10 border border-white/20 border-t-[3px] <?= ($idx % 2 === 0) ? 'border-t-[#F59E0B]' : 'border-t-[#14B8A6]' ?> hover:border-[#F59E0B] transition min-w-0">
+                        <div class="font-display font-bold text-xs text-[#FDE68A] break-words"><?= h($sp[0]) ?></div>
                         <?php if (!empty($sp[1])): ?>
-                          <p class="mt-1 text-[11px] text-slate-100 leading-snug"><?= h($sp[1]) ?></p>
+                          <p class="mt-1 text-[10.5px] sm:text-[11px] text-slate-100 leading-snug break-words"><?= h($sp[1]) ?></p>
                         <?php endif; ?>
                       </div>
                     <?php endforeach; ?>

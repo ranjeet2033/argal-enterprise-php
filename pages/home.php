@@ -67,7 +67,7 @@
       </div>
     </div>
 
-    <!-- Bottom Interactive Scene & Lighting Dock -->
+    <!-- Bottom Interactive Scene Dock -->
     <div class="mt-8 sm:mt-10 pt-5 border-t border-white/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2" role="group" aria-label="Hero environment selector">
         <button type="button" data-hero-env="campus" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-semibold bg-white text-slate-950 border border-white transition text-center shadow-sm">Energy Campus</button>
@@ -75,13 +75,7 @@
         <button type="button" data-hero-env="bess" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#1E3A5F]/75 text-slate-100 border border-white/25 hover:border-white/60 transition text-center">BESS &amp; Grid</button>
         <button type="button" data-hero-env="bridge" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#1E3A5F]/75 text-slate-100 border border-white/25 hover:border-white/60 transition text-center">Highway &amp; Bridge</button>
       </div>
-      <div class="flex items-center justify-between sm:justify-end gap-3 w-full sm:w-auto">
-        <span class="hidden md:inline text-[10px] text-slate-200/80">Representative concept visuals only</span>
-        <div class="inline-flex items-center gap-1 bg-[#1E3A5F]/80 backdrop-blur-sm border border-white/25 rounded-lg p-1 text-xs" role="group" aria-label="Hero lighting mode">
-          <button type="button" data-hero-light="dusk" class="px-3.5 py-2 sm:py-1.5 rounded-md bg-[#F59E0B] text-slate-950 font-semibold transition">Dusk</button>
-          <button type="button" data-hero-light="day" class="px-3.5 py-2 sm:py-1.5 rounded-md text-slate-300 hover:text-white transition">Day</button>
-        </div>
-      </div>
+      <span class="hidden md:inline text-[10px] text-slate-200/80">Representative concept visuals only</span>
     </div>
   </div>
   <!-- Signature Amber-to-Teal Bottom Accent Line -->
@@ -161,35 +155,33 @@
     </div>
 
     <!-- Connected Visual Timeline -->
-    <div class="relative">
-      <!-- Desktop Horizontal Connecting Gradient Line -->
-      <div class="hidden lg:block absolute top-6 left-[8%] right-[8%] h-0.5 bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#F59E0B] opacity-60" aria-hidden="true"></div>
-
-      <div class="grid grid-cols-2 lg:grid-cols-6 gap-2.5 sm:gap-4">
-        <?php
-        $stages = [
-          ['01', 'Pre-Dev', 'Concept', 'Feasibility, resource & site screening'],
-          ['02', 'Design', 'Engineering', 'Detailed design, DPR & BIM planning'],
-          ['03', 'Supply', 'Procurement', 'OEM specs, QAP & vendor vetting'],
-          ['04', 'Build', 'Construction', 'Civil, mechanical & HV execution'],
-          ['05', 'Test', 'Commissioning', 'Grid testing & safety clearance'],
-          ['06', 'Operate', 'O&M', 'Monitoring, upkeep & stewardship'],
-        ];
-        foreach ($stages as $idx => [$num, $tag, $stTitle, $stDesc]):
-            $dotCls = ($idx % 2 === 0) ? 'bg-[#F59E0B] text-slate-950 shadow-amber-500/25' : 'bg-[#14B8A6] text-slate-950 shadow-teal-500/25';
-            ?>
-          <div class="relative flex flex-col items-start lg:items-center lg:text-center min-w-0">
-            <div class="relative z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl <?= $dotCls ?> font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shadow-lg mb-2.5 sm:mb-4 border-4 border-[#F1F5F9]">
+    <div class="grid grid-cols-2 lg:grid-cols-6 gap-2.5 sm:gap-4">
+      <?php
+      $stages = [
+        ['01', 'Pre-Dev', 'Concept', 'Feasibility, resource & site screening'],
+        ['02', 'Design', 'Engineering', 'Detailed design, DPR & BIM planning'],
+        ['03', 'Supply', 'Procurement', 'OEM specs, QAP & vendor vetting'],
+        ['04', 'Build', 'Construction', 'Civil, mechanical & HV execution'],
+        ['05', 'Test', 'Commissioning', 'Grid testing & safety clearance'],
+        ['06', 'Operate', 'O&M', 'Monitoring, upkeep & stewardship'],
+      ];
+      foreach ($stages as $idx => [$num, $tag, $stTitle, $stDesc]):
+          $isEven = ($idx % 2 === 0);
+          $dotCls = $isEven ? 'bg-[#F59E0B] text-slate-950' : 'bg-[#14B8A6] text-slate-950';
+          $topBar = $isEven ? 'border-t-[#F59E0B]' : 'border-t-[#14B8A6]';
+          $tagCls = $isEven ? 'bg-amber-50 text-amber-800 border-amber-200/80' : 'bg-teal-50 text-teal-800 border-teal-200/80';
+          ?>
+        <div class="argal-card w-full p-3 sm:p-4 flex flex-col min-w-0 border-t-[3px] <?= $topBar ?>">
+          <div class="flex items-center justify-between gap-2 mb-2.5 sm:mb-3">
+            <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg <?= $dotCls ?> font-display font-extrabold text-xs sm:text-sm inline-flex items-center justify-center shrink-0 shadow-sm">
               <?= h($num) ?>
-            </div>
-            <div class="argal-card w-full p-3 sm:p-4 flex-1 flex flex-col lg:items-center min-w-0">
-              <span class="px-2 py-0.5 rounded-full bg-slate-100 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-slate-500 self-start lg:self-center"><?= h($tag) ?></span>
-              <div class="mt-1.5 sm:mt-2 font-display font-bold text-xs sm:text-sm text-slate-900 break-words"><?= h($stTitle) ?></div>
-              <p class="mt-1 sm:mt-1.5 text-[10px] sm:text-[11px] text-slate-600 leading-relaxed"><?= h($stDesc) ?></p>
-            </div>
+            </span>
+            <span class="px-2 py-0.5 rounded-full border text-[9px] sm:text-[10px] font-bold uppercase tracking-wider truncate <?= $tagCls ?>"><?= h($tag) ?></span>
           </div>
-        <?php endforeach; ?>
-      </div>
+          <div class="font-display font-bold text-xs sm:text-sm text-[#1E3A5F] leading-snug break-words"><?= h($stTitle) ?></div>
+          <p class="mt-1 sm:mt-1.5 text-[10.5px] sm:text-[11px] text-slate-600 leading-relaxed flex-1"><?= h($stDesc) ?></p>
+        </div>
+      <?php endforeach; ?>
     </div>
 
     <!-- Framed Delivery Models Strip -->
