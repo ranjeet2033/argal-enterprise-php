@@ -1,0 +1,165 @@
+:root {
+  /* New Theme: Midnight Slate + Solar Amber Gold + Teal Accent */
+  --navy-primary: #0F172A;
+  --navy-deep: #0B1120;
+  --navy-secondary: #1E293B;
+  --deep-blue: #1E293B;
+  --emerald: #F59E0B;       /* Primary signature accent: Solar Amber */
+  --emerald-dark: #D97706;  /* Hover / deep amber */
+  --cyan: #14B8A6;          /* Secondary accent: Clean Teal */
+  --white: #F8FAFC;
+  --ink: #0F172A;
+  --muted: #94A3B8;
+  --light-bg: #F1F5F9;
+  --border-subtle: #E2E8F0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--white);
+  color: var(--ink);
+  overflow-x: clip;
+  max-width: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  letter-spacing: -0.015em;
+}
+
+/* Accessible keyboard focus ring */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--emerald);
+  outline-offset: 2px;
+}
+
+/* Prevent iOS auto-zoom on form input focus */
+@media (max-width: 639px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* Homepage WebGL Hero */
+.hero-stage {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  background: var(--navy-deep);
+  overflow: hidden;
+}
+@media (min-width: 1024px) {
+  .hero-stage { min-height: 700px; }
+}
+.hero-scrim {
+  background:
+    radial-gradient(circle at 76% 32%, rgba(245,158,11,0.10), transparent 46%),
+    linear-gradient(96deg, rgba(11,17,32,0.86) 0%, rgba(15,23,42,0.58) 46%, rgba(11,17,32,0.18) 100%),
+    linear-gradient(180deg, rgba(11,17,32,0.38) 0%, rgba(15,23,42,0.06) 48%, rgba(11,17,32,0.84) 100%);
+}
+
+/* Distinct sector hero backgrounds (Midnight Slate + Solar Amber / Teal variants) */
+.hero-variant-corporate {
+  background: radial-gradient(circle at 85% 20%, rgba(245,158,11,0.18), transparent 45%),
+              radial-gradient(circle at 15% 85%, rgba(20,184,166,0.14), transparent 45%),
+              linear-gradient(135deg, #0B1120 0%, #1E293B 62%, #0F172A 100%);
+}
+.hero-variant-energy {
+  background: radial-gradient(circle at 80% 25%, rgba(245,158,11,0.24), transparent 50%),
+              linear-gradient(135deg, #0B1120 0%, #1C2434 55%, #0F172A 100%);
+}
+.hero-variant-grid {
+  background: radial-gradient(circle at 82% 30%, rgba(20,184,166,0.24), transparent 50%),
+              linear-gradient(135deg, #0B1120 0%, #162436 55%, #0F172A 100%);
+}
+.hero-variant-infra {
+  background: radial-gradient(circle at 80% 20%, rgba(245,158,11,0.18), transparent 48%),
+              linear-gradient(135deg, #0B1120 0%, #1F2937 58%, #0F172A 100%);
+}
+.hero-variant-tech {
+  background: radial-gradient(circle at 80% 20%, rgba(20,184,166,0.25), transparent 42%),
+              radial-gradient(circle at 20% 90%, rgba(245,158,11,0.16), transparent 42%),
+              linear-gradient(135deg, #090E1A 0%, #152036 55%, #0F172A 100%);
+}
+.hero-variant-institutional {
+  background: radial-gradient(circle at 85% 25%, rgba(148,163,184,0.18), transparent 48%),
+              linear-gradient(135deg, #0B1120 0%, #1E293B 60%, #0F172A 100%);
+}
+.hero-grid-pattern {
+  background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Status pills */
+.placeholder-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: #FEF3C7;
+  color: #78350F;
+  border: 1px solid #FCD34D;
+}
+.status-pill-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: rgba(245, 158, 11, 0.16);
+  color: #FDE68A;
+  border: 1px solid rgba(251, 191, 36, 0.42);
+}
+
+/* Clean card elevation */
+.argal-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.875rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+@media (hover: hover) {
+  .argal-card:hover {
+    border-color: rgba(245, 158, 11, 0.65);
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.09);
+    transform: translateY(-2px);
+  }
+}
+
+/* Navigation dropdowns */
+.nav-dropdown-panel { display: none; }
+.nav-dropdown:hover .nav-dropdown-panel,
+.nav-dropdown.open .nav-dropdown-panel { display: block; }
+
+/* Hide native scrollbar cleanly on horizontal sibling nav strip */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Mobile drawer accordion arrow */
+details.mob-acc > summary { list-style: none; }
+details.mob-acc > summary::-webkit-details-marker { display: none; }
+details.mob-acc[open] > summary .mob-chevron { transform: rotate(180deg); }
+
+/* RTL-ready layout support for future Arabic (ar) locale activation */
+[dir="rtl"] body { text-align: right; }
+[dir="rtl"] .nav-dropdown-panel { left: auto; right: 0; }
+[dir="rtl"] #mobileNavDrawer > div { right: auto; left: 0; border-left: none; border-right: 1px solid #1e293b; }

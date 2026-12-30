@@ -1,0 +1,29 @@
+RewriteEngine On
+
+# Serve dynamic published-only sitemap.xml from sitemap.php
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# Block direct HTTP access to internal source, migration, storage, test & admin view folders
+RewriteRule ^(src|database|storage|data|tests|docs)/ - [F,L]
+RewriteRule ^admin/(layout\.php|views/) - [F,L]
+
+# Route all non-file, non-directory requests through front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+# Disable directory listings
+Options -Indexes
+
+# Security headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Block direct access to sensitive dotfiles & JSON store
+<FilesMatch "^(\.env|\.env\..*|\.gitignore|cms_store\.json|composer\.(json|lock))$">
+  Require all denied
+</FilesMatch>

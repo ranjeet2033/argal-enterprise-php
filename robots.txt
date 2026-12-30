@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /data/
+Disallow: /storage/
+Disallow: /database/
+Disallow: /src/
+Disallow: /tests/
+Disallow: /uploads/
+Disallow: /search
+Sitemap: https://argalrenewableenergy.com/sitemap.xml

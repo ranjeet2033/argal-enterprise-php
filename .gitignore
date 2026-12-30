@@ -1,0 +1,21 @@
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Runtime data & user uploads
+/data/cms_store.json
+/uploads/*
+!/uploads/.htaccess
+/storage/private_uploads/*
+/database/backups/*
+*.sql.gz
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+*.log
