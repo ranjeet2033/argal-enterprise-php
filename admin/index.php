@@ -1,6 +1,19 @@
 <?php
 declare(strict_types=1);
 
+// Support direct access to /admin/ (real directory bypassed by .htaccess RewriteCond !-d)
+if (!defined('BASE_URL')) {
+    require_once dirname(__DIR__) . '/config.php';
+    require_once dirname(__DIR__) . '/includes/data.php';
+    $rootDir = rtrim(str_replace('\\', '/', dirname(dirname($_SERVER['SCRIPT_NAME'] ?? '/admin/index.php'))), '/');
+    define('BASE_URL', $rootDir === '/' ? '' : $rootDir);
+}
+if (!isset($adminRoute)) {
+    $reqPath = (string) parse_url($_SERVER['REQUEST_URI'] ?? '/admin/', PHP_URL_PATH);
+    $basePrefix = BASE_URL . '/admin';
+    $adminRoute = str_starts_with($reqPath, $basePrefix) ? trim(substr($reqPath, strlen($basePrefix)), '/') : '';
+}
+
 use Argal\AuditLog;
 use Argal\Auth;
 use Argal\Database;
