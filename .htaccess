@@ -1,8 +1,7 @@
 RewriteEngine On
 
-# Disable directory listings & server signature
-Options -Indexes -ExecCGI
-ServerSignature Off
+# Disable directory listings (shared-host safe — no -ExecCGI / ServerSignature)
+Options -Indexes
 
 # Block unwanted HTTP methods (allow GET, POST, HEAD only)
 RewriteCond %{REQUEST_METHOD} !^(GET|POST|HEAD)$ [NC]
