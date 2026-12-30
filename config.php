@@ -1,4 +1,4 @@
-c<?php
+<?php
 declare(strict_types=1);
 
 // Block direct HTTP execution of config.php
