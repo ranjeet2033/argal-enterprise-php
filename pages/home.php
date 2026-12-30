@@ -346,6 +346,37 @@
   </div>
 </section>
 
+<!-- Section: Verified India Clean Energy Market Context (Clearly Attributed) -->
+<section class="bg-[#0B1120] text-white py-12 sm:py-14 border-y border-slate-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-7">
+      <div>
+        <div class="text-[10px] font-bold uppercase tracking-widest text-[#F59E0B]">Industry Context · India</div>
+        <h2 class="mt-1 font-display font-bold text-xl sm:text-2xl text-white">Aligned With India's Clean Energy Transition</h2>
+      </div>
+      <div class="text-[11px] text-slate-400">Source: MNRE / PIB India — National market context (not Argal's installed capacity)</div>
+    </div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#F59E0B]">500 GW</div>
+        <div class="mt-1 text-xs text-slate-300 leading-snug">India's 2030 non-fossil fuel power capacity target</div>
+      </div>
+      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#14B8A6]">318+ GW</div>
+        <div class="mt-1 text-xs text-slate-300 leading-snug">Non-fossil capacity reached (~56% of installed capacity)</div>
+      </div>
+      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#F59E0B]">5 MMT/yr</div>
+        <div class="mt-1 text-xs text-slate-300 leading-snug">National Green Hydrogen Mission 2030 target</div>
+      </div>
+      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#14B8A6]">₹19,744 Cr</div>
+        <div class="mt-1 text-xs text-slate-300 leading-snug">Initial outlay under Green Hydrogen Mission (incl. SIGHT)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- Institutional & Global Strip -->
 <section class="bg-[#1E293B] text-white py-14 border-t border-slate-800">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
