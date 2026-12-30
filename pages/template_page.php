@@ -51,10 +51,10 @@ if (str_starts_with($routeStr, '/business/transmission') || str_starts_with($rou
     $heroImage = 'assets/images/bess.jpg';
 } elseif (str_starts_with($routeStr, '/business/models') || $routeStr === '/business/project-development-models') {
     $heroVariant = 'institutional';
-    $heroImage = null; // Clean architectural navy gradient — no repetitive solar campus image
+    $heroImage = 'assets/images/campus.jpg';
 } elseif (str_starts_with($routeStr, '/about') || str_starts_with($routeStr, '/government') || $routeStr === '/investors' || $routeStr === '/careers' || $routeStr === '/news-media' || $routeStr === '/resources' || $routeStr === '/contact') {
     $heroVariant = 'institutional';
-    $heroImage = null; // Clean executive gradient banner — purposeful & distinct from solar pages
+    $heroImage = 'assets/images/solar_wind.jpg';
 } else {
     $heroVariant = 'corporate';
     $heroImage = $pageMeta['image'] !== 'assets/images/campus.jpg' ? $pageMeta['image'] : null;
@@ -94,17 +94,9 @@ if (($CURRENT_LANG ?? 'en') === 'hi'): ?>
   </div>
 <?php endif;
 
-// Sibling section navigation (clean hidden scrollbar, touch-friendly)
+// Sibling section links (rendered cleanly in the right sidebar — no clunky bar below hero)
 $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['section'] && $r['route'] !== $pageMeta['route']);
-if (!empty($siblings) && count($siblings) <= 14): ?>
-  <div class="bg-[#1E293B] border-b border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex gap-2 overflow-x-auto no-scrollbar text-xs whitespace-nowrap">
-      <?php foreach ($siblings as $sib): ?>
-        <a href="<?= h(site_url($sib['route'])) ?>" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-[#F59E0B] hover:text-slate-950 text-slate-300 transition"><?= h($sib['title']) ?></a>
-      <?php endforeach; ?>
-    </div>
-  </div>
-<?php endif; ?>
+?>
 
 <section class="bg-[#F1F5F9] py-14">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
@@ -168,7 +160,7 @@ if (!empty($siblings) && count($siblings) <= 14): ?>
               <?php else: ?>
                 <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
                   <?php render_section_heading(ucfirst(str_replace('_', ' ', (string) $sec['section_key'])), (string) $sec['heading']); ?>
-                  <p class="mt-3 text-sm text-slate-700 leading-relaxed"><?= h($bodyText) ?></p>
+                  <p class="mt-3 text-sm text-slate-700 leading-relaxed"><?= nl2br(h($bodyText)) ?></p>
                 </div>
               <?php endif; ?>
           <?php endforeach; ?>
@@ -307,6 +299,8 @@ if (!empty($siblings) && count($siblings) <= 14): ?>
             $sitePhone = '';
             $siteWhatsapp = '';
             $siteAddr = '';
+            $siteHeadOffice = '';
+            $siteCin = '';
             $siteLinkedIn = '';
             try {
                 $sPdo = Argal\Database::connection();
@@ -314,34 +308,49 @@ if (!empty($siblings) && count($siblings) <= 14): ?>
                 $ph = (string) ($kv['company_phone'] ?? '');
                 $wa = (string) ($kv['company_whatsapp'] ?? '');
                 $ad = (string) ($kv['company_address'] ?? '');
+                $ho = (string) ($kv['company_head_office'] ?? '');
+                $cin = (string) ($kv['company_cin'] ?? '');
                 $li = (string) ($kv['social_linkedin'] ?? '');
                 if ($ph !== '' && !str_contains($ph, 'Placeholder')) $sitePhone = $ph;
                 if ($wa !== '' && !str_contains($wa, 'Placeholder')) $siteWhatsapp = preg_replace('/[^0-9]/', '', $wa) ?? '';
                 if ($ad !== '' && !str_contains($ad, 'Placeholder')) $siteAddr = $ad;
+                if ($ho !== '') $siteHeadOffice = $ho;
+                if ($cin !== '') $siteCin = $cin;
                 if ($li !== '' && str_starts_with($li, 'https://')) $siteLinkedIn = $li;
             } catch (Throwable $e) {}
             ?>
-            <div class="bg-white border border-slate-200 rounded-xl p-6 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+            <div class="bg-white border border-slate-200 rounded-xl p-6 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
               <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
                 <div class="font-bold text-slate-900 uppercase tracking-wider text-[10px]"><?= h(t('officialEmailLabel')) ?></div>
                 <a href="mailto:<?= h($cms['companyEmail']) ?>" class="mt-1 block font-semibold text-amber-700 break-all"><?= h($cms['companyEmail']) ?></a>
+                <?php if ($siteCin !== ''): ?>
+                  <div class="mt-2 text-[11px] text-slate-600"><strong class="text-slate-800">CIN:</strong> <?= h($siteCin) ?></div>
+                <?php endif; ?>
               </div>
               <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
-                <div class="font-bold text-slate-900 uppercase tracking-wider text-[10px]">Phone / WhatsApp</div>
+                <div class="font-bold text-slate-900 uppercase tracking-wider text-[10px]">Official Mobile / Phone</div>
                 <?php if ($sitePhone !== ''): ?>
-                  <a href="tel:<?= h(preg_replace('/[^0-9+]/', '', $sitePhone) ?? '') ?>" class="mt-1 block font-semibold text-amber-700"><?= h($sitePhone) ?></a>
+                  <div class="mt-1 space-y-1">
+                    <?php foreach (array_filter(array_map('trim', explode(',', $sitePhone))) as $ph): ?>
+                      <a href="tel:<?= h(preg_replace('/[^0-9+]/', '', $ph) ?? '') ?>" class="block font-semibold text-amber-700 hover:underline"><?= h($ph) ?></a>
+                    <?php endforeach; ?>
+                  </div>
                 <?php else: ?>
                   <div class="mt-1 text-slate-500"><?= h(t('phonePending')) ?></div>
                 <?php endif; ?>
                 <?php if ($siteWhatsapp !== ''): ?>
-                  <a href="https://wa.me/<?= h($siteWhatsapp) ?>" target="_blank" rel="noopener" class="mt-1 inline-block text-[11px] font-semibold text-emerald-700 hover:underline">WhatsApp Business →</a>
+                  <a href="https://wa.me/<?= h($siteWhatsapp) ?>" target="_blank" rel="noopener" class="mt-1.5 inline-block text-[11px] font-semibold text-emerald-700 hover:underline">WhatsApp Business →</a>
                 <?php endif; ?>
               </div>
               <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
-                <div class="font-bold text-slate-900 uppercase tracking-wider text-[10px]">Registered Office &amp; Social</div>
-                <div class="mt-1 text-slate-500"><?= $siteAddr !== '' ? h($siteAddr) : h(t('officePending')) ?></div>
+                <div class="font-bold text-slate-900 uppercase tracking-wider text-[10px]">Registered Office</div>
+                <div class="mt-1 text-slate-700 leading-relaxed"><?= $siteAddr !== '' ? h($siteAddr) : h(t('officePending')) ?></div>
+              </div>
+              <div class="p-4 rounded-lg bg-[#F1F5F9] border border-slate-200">
+                <div class="font-bold text-slate-900 uppercase tracking-wider text-[10px]">Head Office</div>
+                <div class="mt-1 text-slate-700 leading-relaxed"><?= $siteHeadOffice !== '' ? h($siteHeadOffice) : 'Gwalior, Madhya Pradesh (Coming soon)' ?></div>
                 <?php if ($siteLinkedIn !== ''): ?>
-                  <a href="<?= h($siteLinkedIn) ?>" target="_blank" rel="noopener" class="mt-1 inline-block text-[11px] font-semibold text-amber-700 hover:underline">LinkedIn →</a>
+                  <a href="<?= h($siteLinkedIn) ?>" target="_blank" rel="noopener" class="mt-1.5 inline-block text-[11px] font-semibold text-amber-700 hover:underline">LinkedIn →</a>
                 <?php endif; ?>
               </div>
             </div>
@@ -413,6 +422,22 @@ if (!empty($siblings) && count($siblings) <= 14): ?>
           <a href="mailto:<?= h($cms['companyEmail']) ?>" class="block text-[#F59E0B] font-semibold break-all"><?= h($cms['companyEmail']) ?></a>
           <a href="<?= h(site_url('/contact')) ?>" class="inline-flex items-center justify-center mt-1 px-4 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 font-semibold min-h-[40px]">Contact Form →</a>
         </div>
+
+        <?php if (!empty($siblings) && count($siblings) <= 14): ?>
+          <nav class="argal-card p-5" aria-label="In this section">
+            <div class="text-[10px] font-bold uppercase tracking-widest text-amber-700 mb-3">In This Section (<?= count($siblings) ?>)</div>
+            <ul class="divide-y divide-slate-100 text-xs">
+              <?php foreach ($siblings as $sib): ?>
+                <li>
+                  <a href="<?= h(site_url($sib['route'])) ?>" class="flex items-center justify-between gap-2 py-2.5 text-slate-700 hover:text-amber-700 font-medium transition leading-snug">
+                    <span><?= h($sib['title']) ?></span>
+                    <span class="text-slate-400 shrink-0" aria-hidden="true">→</span>
+                  </a>
+                </li>
+              <?php endforeach; ?>
+            </ul>
+          </nav>
+        <?php endif; ?>
       </aside>
     </div>
   </div>

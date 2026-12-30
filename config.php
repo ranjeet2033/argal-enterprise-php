@@ -1,6 +1,21 @@
 <?php
 declare(strict_types=1);
 
+// Block direct HTTP execution of config.php
+if (isset($_SERVER['SCRIPT_FILENAME']) && realpath($_SERVER['SCRIPT_FILENAME']) === __FILE__) {
+    http_response_code(403);
+    exit('Forbidden');
+}
+
+// Harden PHP runtime error & session behavior (never leak stack traces to visitors)
+ini_set('display_errors', '0');
+ini_set('display_startup_errors', '0');
+ini_set('log_errors', '1');
+ini_set('session.use_strict_mode', '1');
+ini_set('session.use_only_cookies', '1');
+ini_set('session.cookie_httponly', '1');
+header_remove('X-Powered-By');
+
 require_once __DIR__ . '/src/bootstrap.php';
 
 if (session_status() === PHP_SESSION_NONE) {
@@ -9,6 +24,7 @@ if (session_status() === PHP_SESSION_NONE) {
         'cookie_httponly' => true,
         'cookie_samesite' => 'Lax',
         'cookie_secure' => Argal\Env::bool('SESSION_SECURE_COOKIE', false),
+        'use_strict_mode' => true,
     ]);
 }
 

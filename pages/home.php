@@ -290,6 +290,62 @@
   </div>
 </section>
 
+<!-- Section: Board of Directors & Leadership -->
+<section class="bg-[#F1F5F9] py-16 sm:py-20 border-t border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+      <?php render_section_heading(
+          'Board & Leadership',
+          'Executive Stewardship & Corporate Governance',
+          'Guiding Argal Renewable Energy & Infrastructure Development Pvt. Ltd. with technical discipline, transparent governance, and long-term vision.'
+      ); ?>
+      <a href="<?= h(site_url('/about/board-leadership')) ?>" class="inline-flex self-start md:self-auto items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-bold whitespace-nowrap transition">
+        Full Leadership Profiles <span aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Anil Argal -->
+      <article class="argal-card p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex items-start gap-4">
+          <div class="w-16 h-16 rounded-2xl bg-[#0F172A] border-2 border-[#F59E0B] flex items-center justify-center font-display font-extrabold text-xl text-[#F59E0B] shrink-0 shadow-md">AA</div>
+          <div class="min-w-0">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[10px] font-bold uppercase tracking-wider">Founder · CMD · CEO</span>
+            <h3 class="mt-2 font-display font-extrabold text-xl text-slate-900 leading-tight">Anil Argal</h3>
+            <div class="text-xs text-slate-500 mt-0.5">Founder, Chairman, Managing Director &amp; Chief Executive Officer</div>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed flex-1">
+          Entrepreneur and renewable energy leader with approximately 12 years of experience across solar EPC, project execution, business development, and infrastructure. Holds a B.Tech in Civil Engineering and an MBA with specialization in Sustainability and Renewable Energy.
+        </p>
+        <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
+          <span class="text-slate-500">B.Tech (Civil) · MBA (Sustainability &amp; RE)</span>
+          <a href="<?= h(site_url('/about/chairman-message')) ?>" class="font-bold text-amber-700 hover:underline">Read Message →</a>
+        </div>
+      </article>
+
+      <!-- Pinky Argal -->
+      <article class="argal-card p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex items-start gap-4">
+          <div class="w-16 h-16 rounded-2xl bg-[#0F172A] border-2 border-[#14B8A6] flex items-center justify-center font-display font-extrabold text-xl text-[#14B8A6] shrink-0 shadow-md">PA</div>
+          <div class="min-w-0">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[10px] font-bold uppercase tracking-wider">Board of Directors</span>
+            <h3 class="mt-2 font-display font-extrabold text-xl text-slate-900 leading-tight">Pinky Argal</h3>
+            <div class="text-xs text-slate-500 mt-0.5">Director – Board of Directors</div>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed flex-1">
+          Serves as a Director on the Board of Argal Renewable Energy &amp; Infrastructure Development Pvt. Ltd., contributing to corporate governance, long-term vision, organizational development, and strategic business growth.
+        </p>
+        <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
+          <span class="text-slate-500">Corporate Governance &amp; Strategy</span>
+          <a href="<?= h(site_url('/about/board-leadership')) ?>" class="font-bold text-teal-700 hover:underline">View Profile →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- Institutional & Global Strip -->
 <section class="bg-[#1E293B] text-white py-14 border-t border-slate-800">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6">

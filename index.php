@@ -71,6 +71,10 @@ if (isset($allRoutes[$slug])) {
     $route = '/search';
     $pageTitle = 'Search | Argal Renewable Energy & Infrastructure Development Pvt. Ltd.';
     $viewFile = 'pages/search.php';
+} elseif ($slug === 'business') {
+    $route = '/business';
+    $pageTitle = 'Business Verticals & Sectors | Argal Renewable Energy & Infrastructure Development Pvt. Ltd.';
+    $viewFile = 'pages/business_hub.php';
 } elseif ($slug === 'media-gallery') {
     $route = '/media-gallery';
     $pageTitle = 'Media & Photo Gallery | Argal Renewable Energy & Infrastructure Development Pvt. Ltd.';

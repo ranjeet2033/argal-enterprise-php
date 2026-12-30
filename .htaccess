@@ -1,29 +1,49 @@
 RewriteEngine On
 
+# Disable directory listings & server signature
+Options -Indexes -ExecCGI
+ServerSignature Off
+
+# Block unwanted HTTP methods (allow GET, POST, HEAD only)
+RewriteCond %{REQUEST_METHOD} !^(GET|POST|HEAD)$ [NC]
+RewriteRule .* - [F,L]
+
 # Serve dynamic published-only sitemap.xml from sitemap.php
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
-# Block direct HTTP access to internal source, migration, storage, test & admin view folders
-RewriteRule ^(src|database|storage|data|tests|docs)/ - [F,L]
-RewriteRule ^admin/(layout\.php|views/) - [F,L]
+# Block ALL direct HTTP access to internal source, include, migration, storage, test, doc & hidden dirs
+RewriteRule ^(src|includes|database|storage|data|tests|docs|\.agents|\.git|\.github)(/|$) - [F,L,NC]
+RewriteRule ^admin/(layout\.php|views/) - [F,L,NC]
+RewriteRule ^config\.php$ - [F,L,NC]
+
+# Prevent script/executable execution anywhere inside assets or uploads
+RewriteRule ^(assets|uploads|storage|data)/.*\.(php|phtml|php3|php4|php5|php7|php8|phar|sh|cgi|pl|py|exe|bat|cmd|ps1)$ - [F,L,NC]
+
+# Basic edge-level filter for obvious traversal / injection probes
+RewriteCond %{QUERY_STRING} (\.\./|\.\.\\|php://|expect://|input://|<script|GLOBALS\[|_REQUEST\[|base64_encode) [NC]
+RewriteRule .* - [F,L]
+
+# Block sensitive file extensions & dotfiles globally
+<FilesMatch "(^\.|\.(env|sql|log|md|csv|json|yml|yaml|bak|old|orig|save|swp|ini|sh|lock|dist|conf|git)$)">
+  Require all denied
+</FilesMatch>
+
+# Keep sitemap.xml and robots.txt explicitly allowed
+<FilesMatch "^(sitemap\.xml|robots\.txt)$">
+  Require all granted
+</FilesMatch>
 
 # Route all non-file, non-directory requests through front controller
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ index.php [QSA,L]
 
-# Disable directory listings
-Options -Indexes
-
-# Security headers
+# Security headers & remove PHP version fingerprint
 <IfModule mod_headers.c>
-  Header set X-Content-Type-Options "nosniff"
-  Header set X-Frame-Options "SAMEORIGIN"
-  Header set Referrer-Policy "strict-origin-when-cross-origin"
-  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
 </IfModule>
-
-# Block direct access to sensitive dotfiles & JSON store
-<FilesMatch "^(\.env|\.env\..*|\.gitignore|cms_store\.json|composer\.(json|lock))$">
-  Require all denied
-</FilesMatch>

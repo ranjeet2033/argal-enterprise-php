@@ -1,0 +1,5 @@
+# Static assets only — prevent any script execution inside assets/
+Options -Indexes -ExecCGI
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|php8|phar|sh|cgi|pl|py|exe|bat|cmd|ps1)$">
+  Require all denied
+</FilesMatch>

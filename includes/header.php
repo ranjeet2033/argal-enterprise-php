@@ -65,9 +65,24 @@ $ogLocale = $CURRENT_LANG === 'hi' ? 'hi_IN' : 'en_US';
       '@context' => 'https://schema.org',
       '@type' => 'Organization',
       'name' => 'Argal Renewable Energy & Infrastructure Development Pvt. Ltd.',
+      'slogan' => 'Innovate · Build · Transform',
       'url' => site_url('/'),
       'logo' => site_url('assets/images/argal-logo.jpg'),
       'email' => 'argalrenewableenergy@gmail.com',
+      'telephone' => '+91-7580800036',
+      'identifier' => [
+          '@type' => 'PropertyValue',
+          'propertyID' => 'CIN',
+          'value' => 'U42201MP2026PTC088807',
+      ],
+      'address' => [
+          '@type' => 'PostalAddress',
+          'streetAddress' => 'Madanu, Vijaypur, Sichai Colony, Vijaypur',
+          'addressLocality' => 'Sheopur',
+          'addressRegion' => 'Madhya Pradesh',
+          'postalCode' => '476332',
+          'addressCountry' => 'IN',
+      ],
   ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>
   </script>
 </head>
@@ -77,10 +92,16 @@ $ogLocale = $CURRENT_LANG === 'hi' ? 'hi_IN' : 'en_US';
 <header class="sticky top-0 z-40 bg-[#0F172A]/95 backdrop-blur-md border-b border-slate-800/80 text-white">
   <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
     <a href="<?= h(site_url('/')) ?>" class="flex items-center gap-2.5 sm:gap-3 shrink-0 min-w-0">
-      <img src="<?= h(site_url('assets/images/argal-emblem.png')) ?>" alt="Argal Renewable Energy & Infrastructure Development Pvt. Ltd. logo" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white p-0.5 object-contain border border-[#F59E0B]/60 shrink-0 shadow-sm">
-      <div class="min-w-0">
-        <div class="font-display font-extrabold text-sm sm:text-[15px] tracking-wide text-white leading-none">ARGAL</div>
-        <div class="hidden sm:block text-[9.5px] text-slate-300 tracking-wide mt-0.5 whitespace-nowrap">Renewable Energy &amp; Infrastructure Development Pvt. Ltd.</div>
+      <img src="<?= h(site_url('assets/images/argal-emblem.png')) ?>" alt="Argal Renewable Energy & Infrastructure Development Pvt. Ltd. logo" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 object-contain border border-[#F59E0B]/70 shrink-0 shadow-md">
+      <div class="min-w-0 leading-tight">
+        <div class="font-display font-extrabold text-[13px] sm:text-sm tracking-wide text-white leading-tight whitespace-nowrap">
+          <span class="sm:hidden">ARGAL</span>
+          <span class="hidden sm:inline">ARGAL RENEWABLE ENERGY</span>
+        </div>
+        <div class="text-[9px] sm:text-[10px] font-semibold text-[#F59E0B] tracking-wide leading-tight mt-0.5 whitespace-nowrap">
+          <span class="sm:hidden">Renewable Energy &amp; Infra</span>
+          <span class="hidden sm:inline">&amp; INFRASTRUCTURE DEVELOPMENT PVT. LTD.</span>
+        </div>
       </div>
     </a>
 
