@@ -41,7 +41,7 @@
 
       <!-- Right: Frosted Glass Executive Highlight Card -->
       <div class="lg:col-span-5 hidden sm:block">
-        <div class="rounded-2xl bg-[#0F172A]/75 backdrop-blur-md border border-white/15 p-6 shadow-2xl space-y-5">
+        <div class="rounded-2xl bg-[#1E3A5F]/65 backdrop-blur-md border border-white/20 p-6 shadow-2xl space-y-5">
           <div class="flex items-center justify-between gap-3">
             <div class="flex items-center gap-2.5">
               <img src="<?= h(site_url('assets/images/argal-emblem.png')) ?>" alt="Argal Logo" class="w-10 h-10 rounded-full bg-white p-0.5 object-contain border border-[#F59E0B]/60 shrink-0">
@@ -71,13 +71,13 @@
     <div class="mt-8 sm:mt-10 pt-5 border-t border-white/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2" role="group" aria-label="Hero environment selector">
         <button type="button" data-hero-env="campus" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-semibold bg-white text-slate-950 border border-white transition text-center shadow-sm">Energy Campus</button>
-        <button type="button" data-hero-env="solarWind" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#0F172A]/80 text-slate-200 border border-white/20 hover:border-white/50 transition text-center">Wind &amp; Solar</button>
-        <button type="button" data-hero-env="bess" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#0F172A]/80 text-slate-200 border border-white/20 hover:border-white/50 transition text-center">BESS &amp; Grid</button>
-        <button type="button" data-hero-env="bridge" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#0F172A]/80 text-slate-200 border border-white/20 hover:border-white/50 transition text-center">Highway &amp; Bridge</button>
+        <button type="button" data-hero-env="solarWind" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#1E3A5F]/75 text-slate-100 border border-white/25 hover:border-white/60 transition text-center">Wind &amp; Solar</button>
+        <button type="button" data-hero-env="bess" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#1E3A5F]/75 text-slate-100 border border-white/25 hover:border-white/60 transition text-center">BESS &amp; Grid</button>
+        <button type="button" data-hero-env="bridge" class="px-3.5 py-2.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-medium bg-[#1E3A5F]/75 text-slate-100 border border-white/25 hover:border-white/60 transition text-center">Highway &amp; Bridge</button>
       </div>
       <div class="flex items-center justify-between sm:justify-end gap-3 w-full sm:w-auto">
-        <span class="hidden md:inline text-[10px] text-slate-400">Representative concept visuals only</span>
-        <div class="inline-flex items-center gap-1 bg-[#0F172A]/85 backdrop-blur-sm border border-white/20 rounded-lg p-1 text-xs" role="group" aria-label="Hero lighting mode">
+        <span class="hidden md:inline text-[10px] text-slate-200/80">Representative concept visuals only</span>
+        <div class="inline-flex items-center gap-1 bg-[#1E3A5F]/80 backdrop-blur-sm border border-white/25 rounded-lg p-1 text-xs" role="group" aria-label="Hero lighting mode">
           <button type="button" data-hero-light="dusk" class="px-3.5 py-2 sm:py-1.5 rounded-md bg-[#F59E0B] text-slate-950 font-semibold transition">Dusk</button>
           <button type="button" data-hero-light="day" class="px-3.5 py-2 sm:py-1.5 rounded-md text-slate-300 hover:text-white transition">Day</button>
         </div>
@@ -85,7 +85,7 @@
     </div>
   </div>
   <!-- Signature Amber-to-Teal Bottom Accent Line -->
-  <div class="relative z-10 h-1 w-full bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#0F172A]" aria-hidden="true"></div>
+  <div class="relative z-10 h-1 w-full bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#38BDF8]" aria-hidden="true"></div>
 </section>
 
 <!-- Corporate Overview + Proposed 250 MW Opportunity -->
@@ -96,7 +96,7 @@
       <h2 class="mt-2 font-display font-extrabold text-2xl sm:text-4xl text-slate-900 leading-tight"><?= h(t('corpIntroTitle')) ?></h2>
       <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl"><?= h(t('corpIntroCopy')) ?></p>
       <div class="mt-6 flex flex-wrap gap-3 text-xs font-semibold">
-        <a href="<?= h(site_url('/about')) ?>" class="px-4 py-2.5 rounded-lg bg-[#0F172A] hover:bg-[#273549] text-white transition">About Argal →</a>
+        <a href="<?= h(site_url('/about')) ?>" class="px-4 py-2.5 rounded-lg bg-[#1E3A5F] hover:bg-[#2B4C73] text-white transition">About Argal →</a>
         <a href="<?= h(site_url('/business/project-development-models')) ?>" class="px-4 py-2.5 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 transition">11 Delivery Models</a>
       </div>
     </div>
@@ -104,7 +104,7 @@
       <span class="placeholder-pill"><?= h(t('proposedLabel')) ?></span>
       <h3 class="mt-3.5 font-display font-bold text-xl text-slate-900 leading-snug"><?= h(t('proposed250Title')) ?></h3>
       <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><?= h(t('proposed250Note')) ?></p>
-      <a href="<?= h(site_url('/projects/proj-250mw-solar')) ?>" class="mt-5 inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#0F172A] hover:bg-[#273549] text-white text-xs font-semibold transition">
+      <a href="<?= h(site_url('/projects/proj-250mw-solar')) ?>" class="mt-5 inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#1E3A5F] hover:bg-[#2B4C73] text-white text-xs font-semibold transition">
         Inspect Proposed Brief <span aria-hidden="true">→</span>
       </a>
     </div>
@@ -131,7 +131,7 @@
         <article class="argal-card overflow-hidden flex flex-col">
           <div class="relative overflow-hidden">
             <img src="<?= h(site_url($img)) ?>" alt="<?= h($title) ?> — representative concept image" class="w-full h-44 object-cover" loading="lazy">
-            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#0F172A]/85 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider text-[#F59E0B] border border-white/10"><?= h($tag) ?></span>
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#1E3A5F]/90 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider text-[#FDE68A] border border-white/15"><?= h($tag) ?></span>
           </div>
           <div class="p-5 flex-1 flex flex-col">
             <h3 class="font-display font-bold text-lg text-slate-900"><?= h($title) ?></h3>
@@ -155,7 +155,7 @@
           'End-to-End Lifecycle & Flexible Delivery Models',
           'A disciplined six-stage delivery methodology spanning early-stage feasibility, engineering, procurement, construction, commissioning, and lifecycle operations.'
       ); ?>
-      <a href="<?= h(site_url('/business/project-development-models')) ?>" class="inline-flex self-start lg:self-auto items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-bold whitespace-nowrap transition shadow-sm">
+      <a href="<?= h(site_url('/business/project-development-models')) ?>" class="inline-flex self-start lg:self-auto items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1E3A5F] hover:bg-[#2B4C73] text-white text-xs font-bold whitespace-nowrap transition shadow-sm">
         Explore All 11 Models <span aria-hidden="true">→</span>
       </a>
     </div>
@@ -193,9 +193,9 @@
     </div>
 
     <!-- Framed Delivery Models Strip -->
-    <div class="rounded-2xl bg-[#0F172A] text-white p-5 sm:p-6 border border-slate-800 shadow-lg flex flex-col lg:flex-row lg:items-center gap-4">
+    <div class="rounded-2xl bg-gradient-to-r from-[#1E3A5F] to-[#264E75] text-white p-5 sm:p-6 border border-[#2B527A] shadow-md flex flex-col lg:flex-row lg:items-center gap-4">
       <div class="shrink-0">
-        <div class="text-[10px] font-bold uppercase tracking-widest text-[#F59E0B]">Commercial Structures</div>
+        <div class="text-[10px] font-bold uppercase tracking-widest text-[#FDE68A]">Commercial Structures</div>
         <div class="font-display font-bold text-sm text-white mt-0.5">Flexible Engagement Models</div>
       </div>
       <div class="flex flex-wrap gap-2 text-xs lg:ml-auto">
@@ -211,7 +211,7 @@
           ['/business/models/investment-project-financing', 'Project Financing'],
         ];
         foreach ($models as [$mUrl, $mLabel]): ?>
-          <a href="<?= h(site_url($mUrl)) ?>" class="px-3.5 py-2 rounded-lg bg-white/[0.07] border border-white/15 hover:bg-[#F59E0B] hover:text-slate-950 hover:border-[#F59E0B] text-slate-100 font-semibold transition"><?= h($mLabel) ?></a>
+          <a href="<?= h(site_url($mUrl)) ?>" class="px-3.5 py-2 rounded-lg bg-white/10 border border-white/20 hover:bg-[#F59E0B] hover:text-slate-950 hover:border-[#F59E0B] text-white font-semibold transition"><?= h($mLabel) ?></a>
         <?php endforeach; ?>
       </div>
     </div>
@@ -219,16 +219,15 @@
 </section>
 
 <!-- Section: 7 Proposed AI, Technology & Innovation Divisions -->
-<section class="bg-[#0F172A] text-white py-16 sm:py-20 border-t border-slate-800">
+<section class="bg-white text-slate-900 py-16 sm:py-20 border-t border-slate-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
     <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
       <?php render_section_heading(
           'Proposed Innovation Divisions',
           'Seven Technology Frameworks Supporting Clean Energy & Infra',
-          'Conceptual divisions structured for analytics, 24x7 dispatch, circularity, water systems, digital construction, rural access, and risk governance.',
-          true
+          'Conceptual divisions structured for analytics, 24x7 dispatch, circularity, water systems, digital construction, rural access, and risk governance.'
       ); ?>
-      <a href="<?= h(site_url('/technology')) ?>" class="text-xs font-bold text-[#14B8A6] hover:text-teal-300 whitespace-nowrap">View All Divisions →</a>
+      <a href="<?= h(site_url('/technology')) ?>" class="text-xs font-bold text-teal-700 hover:text-teal-800 whitespace-nowrap">View All Divisions →</a>
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -243,20 +242,20 @@
         ['/technology/argal-risk-intelligence', 'Argal Risk Intelligence', 'Structured project risk & governance analytics concept.'],
       ];
       foreach ($techDivs as [$tUrl, $tName, $tDesc]): ?>
-        <a href="<?= h(site_url($tUrl)) ?>" class="group p-5 rounded-xl bg-[#1E293B]/75 border border-slate-700 hover:border-[#14B8A6] transition flex flex-col">
-          <span class="status-pill-dark self-start">Proposed · Concept</span>
-          <h3 class="mt-3 font-display font-bold text-base text-white group-hover:text-[#14B8A6] transition"><?= h($tName) ?></h3>
-          <p class="mt-1.5 text-xs text-slate-300 leading-relaxed flex-1"><?= h($tDesc) ?></p>
-          <span class="mt-4 text-xs font-semibold text-[#F59E0B]">Explore Division →</span>
+        <a href="<?= h(site_url($tUrl)) ?>" class="argal-card group p-5 flex flex-col bg-[#F8FAFC]">
+          <span class="placeholder-pill self-start">Proposed · Concept</span>
+          <h3 class="mt-3 font-display font-bold text-base text-slate-900 group-hover:text-teal-700 transition"><?= h($tName) ?></h3>
+          <p class="mt-1.5 text-xs text-slate-600 leading-relaxed flex-1"><?= h($tDesc) ?></p>
+          <span class="mt-4 text-xs font-semibold text-amber-700">Explore Division →</span>
         </a>
       <?php endforeach; ?>
-      <a href="<?= h(site_url('/partnerships')) ?>" class="p-5 rounded-xl bg-gradient-to-br from-[#F59E0B]/20 to-[#14B8A6]/15 border border-[#F59E0B]/40 hover:border-[#F59E0B] transition flex flex-col justify-between">
+      <a href="<?= h(site_url('/partnerships')) ?>" class="p-5 rounded-xl bg-gradient-to-br from-amber-50 to-teal-50 border border-amber-300/80 hover:border-amber-500 transition flex flex-col justify-between shadow-sm">
         <div>
-          <div class="text-[10px] font-bold uppercase tracking-widest text-[#FDE68A]">Collaborate</div>
-          <h3 class="mt-2 font-display font-bold text-lg text-white">Technology &amp; R&amp;D Partnerships</h3>
-          <p class="mt-1.5 text-xs text-slate-200 leading-relaxed">Partner with us on OEM solutions, SCADA, energy storage, and engineering innovation.</p>
+          <div class="text-[10px] font-bold uppercase tracking-widest text-amber-800">Collaborate</div>
+          <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Technology &amp; R&amp;D Partnerships</h3>
+          <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">Partner with us on OEM solutions, SCADA, energy storage, and engineering innovation.</p>
         </div>
-        <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#F59E0B]">Start a Conversation →</span>
+        <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-amber-800">Start a Conversation →</span>
       </a>
     </div>
   </div>
@@ -299,7 +298,7 @@
           'Executive Stewardship & Corporate Governance',
           'Guiding Argal Renewable Energy & Infrastructure Development Pvt. Ltd. with technical discipline, transparent governance, and long-term vision.'
       ); ?>
-      <a href="<?= h(site_url('/about/board-leadership')) ?>" class="inline-flex self-start md:self-auto items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-bold whitespace-nowrap transition">
+      <a href="<?= h(site_url('/about/board-leadership')) ?>" class="inline-flex self-start md:self-auto items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1E3A5F] hover:bg-[#2B4C73] text-white text-xs font-bold whitespace-nowrap transition">
         Full Leadership Profiles <span aria-hidden="true">→</span>
       </a>
     </div>
@@ -308,7 +307,7 @@
       <!-- Anil Argal -->
       <article class="argal-card p-6 sm:p-8 flex flex-col gap-5">
         <div class="flex items-start gap-4">
-          <div class="w-16 h-16 rounded-2xl bg-[#0F172A] border-2 border-[#F59E0B] flex items-center justify-center font-display font-extrabold text-xl text-[#F59E0B] shrink-0 shadow-md">AA</div>
+          <div class="w-16 h-16 rounded-2xl bg-[#1E3A5F] border-2 border-[#F59E0B] flex items-center justify-center font-display font-extrabold text-xl text-[#FDE68A] shrink-0 shadow-md">AA</div>
           <div class="min-w-0">
             <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[10px] font-bold uppercase tracking-wider">Founder · CMD · CEO</span>
             <h3 class="mt-2 font-display font-extrabold text-xl text-slate-900 leading-tight">Anil Argal</h3>
@@ -327,7 +326,7 @@
       <!-- Pinky Argal -->
       <article class="argal-card p-6 sm:p-8 flex flex-col gap-5">
         <div class="flex items-start gap-4">
-          <div class="w-16 h-16 rounded-2xl bg-[#0F172A] border-2 border-[#14B8A6] flex items-center justify-center font-display font-extrabold text-xl text-[#14B8A6] shrink-0 shadow-md">PA</div>
+          <div class="w-16 h-16 rounded-2xl bg-[#1E3A5F] border-2 border-[#14B8A6] flex items-center justify-center font-display font-extrabold text-xl text-[#5EEAD4] shrink-0 shadow-md">PA</div>
           <div class="min-w-0">
             <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[10px] font-bold uppercase tracking-wider">Board of Directors</span>
             <h3 class="mt-2 font-display font-extrabold text-xl text-slate-900 leading-tight">Pinky Argal</h3>
@@ -347,53 +346,53 @@
 </section>
 
 <!-- Section: Verified India Clean Energy Market Context (Clearly Attributed) -->
-<section class="bg-[#0B1120] text-white py-12 sm:py-14 border-y border-slate-800">
+<section class="bg-gradient-to-r from-[#1E3A5F] via-[#264D73] to-[#1D5668] text-white py-12 sm:py-14 border-y border-white/15">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-7">
       <div>
-        <div class="text-[10px] font-bold uppercase tracking-widest text-[#F59E0B]">Industry Context · India</div>
+        <div class="text-[10px] font-bold uppercase tracking-widest text-[#FDE68A]">Industry Context · India</div>
         <h2 class="mt-1 font-display font-bold text-xl sm:text-2xl text-white">Aligned With India's Clean Energy Transition</h2>
       </div>
-      <div class="text-[11px] text-slate-400">Source: MNRE / PIB India — National market context (not Argal's installed capacity)</div>
+      <div class="text-[11px] text-slate-200/85">Source: MNRE / PIB India — National market context (not Argal's installed capacity)</div>
     </div>
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
-        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#F59E0B]">500 GW</div>
-        <div class="mt-1 text-xs text-slate-300 leading-snug">India's 2030 non-fossil fuel power capacity target</div>
+      <div class="p-5 rounded-xl bg-white/[0.10] border border-white/20 backdrop-blur-sm">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#FDE68A]">500 GW</div>
+        <div class="mt-1 text-xs text-slate-100 leading-snug">India's 2030 non-fossil fuel power capacity target</div>
       </div>
-      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
-        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#14B8A6]">318+ GW</div>
-        <div class="mt-1 text-xs text-slate-300 leading-snug">Non-fossil capacity reached (~56% of installed capacity)</div>
+      <div class="p-5 rounded-xl bg-white/[0.10] border border-white/20 backdrop-blur-sm">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#5EEAD4]">318+ GW</div>
+        <div class="mt-1 text-xs text-slate-100 leading-snug">Non-fossil capacity reached (~56% of installed capacity)</div>
       </div>
-      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
-        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#F59E0B]">5 MMT/yr</div>
-        <div class="mt-1 text-xs text-slate-300 leading-snug">National Green Hydrogen Mission 2030 target</div>
+      <div class="p-5 rounded-xl bg-white/[0.10] border border-white/20 backdrop-blur-sm">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#FDE68A]">5 MMT/yr</div>
+        <div class="mt-1 text-xs text-slate-100 leading-snug">National Green Hydrogen Mission 2030 target</div>
       </div>
-      <div class="p-5 rounded-xl bg-white/[0.04] border border-white/10">
-        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#14B8A6]">₹19,744 Cr</div>
-        <div class="mt-1 text-xs text-slate-300 leading-snug">Initial outlay under Green Hydrogen Mission (incl. SIGHT)</div>
+      <div class="p-5 rounded-xl bg-white/[0.10] border border-white/20 backdrop-blur-sm">
+        <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#5EEAD4]">₹19,744 Cr</div>
+        <div class="mt-1 text-xs text-slate-100 leading-snug">Initial outlay under Green Hydrogen Mission (incl. SIGHT)</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Institutional & Global Strip -->
-<section class="bg-[#1E293B] text-white py-14 border-t border-slate-800">
+<section class="bg-[#F8FAFC] text-slate-900 py-14 border-t border-slate-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
-    <a href="<?= h(site_url('/government-institutional')) ?>" class="p-6 rounded-xl bg-[#0F172A]/70 border border-slate-700 hover:border-[#F59E0B] transition">
-      <div class="text-[11px] font-bold uppercase tracking-widest text-[#F59E0B]">Public Sector</div>
-      <h3 class="mt-2 font-display font-bold text-lg text-white">Government &amp; PSU</h3>
-      <p class="mt-2 text-xs text-[#94A3B8] leading-relaxed">Structured engagement for ministries, PSUs, DISCOMs, tendering agencies &amp; PPP authorities.</p>
+    <a href="<?= h(site_url('/government-institutional')) ?>" class="argal-card p-6">
+      <div class="text-[11px] font-bold uppercase tracking-widest text-amber-700">Public Sector</div>
+      <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Government &amp; PSU</h3>
+      <p class="mt-2 text-xs text-slate-600 leading-relaxed">Structured engagement for ministries, PSUs, DISCOMs, tendering agencies &amp; PPP authorities.</p>
     </a>
-    <a href="<?= h(site_url('/investors')) ?>" class="p-6 rounded-xl bg-[#0F172A]/70 border border-slate-700 hover:border-[#F59E0B] transition">
-      <div class="text-[11px] font-bold uppercase tracking-widest text-[#14B8A6]">Capital &amp; SPVs</div>
-      <h3 class="mt-2 font-display font-bold text-lg text-white">Investors &amp; Financing</h3>
-      <p class="mt-2 text-xs text-[#94A3B8] leading-relaxed">Equity/debt structuring, project SPV governance &amp; institutional co-development dialogue.</p>
+    <a href="<?= h(site_url('/investors')) ?>" class="argal-card p-6">
+      <div class="text-[11px] font-bold uppercase tracking-widest text-teal-700">Capital &amp; SPVs</div>
+      <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Investors &amp; Financing</h3>
+      <p class="mt-2 text-xs text-slate-600 leading-relaxed">Equity/debt structuring, project SPV governance &amp; institutional co-development dialogue.</p>
     </a>
-    <a href="<?= h(site_url('/global-presence')) ?>" class="p-6 rounded-xl bg-[#0F172A]/70 border border-slate-700 hover:border-[#F59E0B] transition">
-      <div class="text-[11px] font-bold uppercase tracking-widest text-[#F59E0B]">Target Corridors</div>
-      <h3 class="mt-2 font-display font-bold text-lg text-white">Global Presence</h3>
-      <p class="mt-2 text-xs text-[#94A3B8] leading-relaxed">India home market alongside target Africa, Middle East &amp; Asia evaluation corridors.</p>
+    <a href="<?= h(site_url('/global-presence')) ?>" class="argal-card p-6">
+      <div class="text-[11px] font-bold uppercase tracking-widest text-amber-700">Target Corridors</div>
+      <h3 class="mt-2 font-display font-bold text-lg text-[#1E3A5F]">Global Presence</h3>
+      <p class="mt-2 text-xs text-slate-600 leading-relaxed">India home market alongside target Africa, Middle East &amp; Asia evaluation corridors.</p>
     </a>
   </div>
 </section>

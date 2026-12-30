@@ -29,7 +29,7 @@ $gallery = [
         <figure class="argal-card overflow-hidden flex flex-col">
           <div class="relative">
             <img src="<?= h(site_url($src)) ?>" alt="<?= h($title) ?> — <?= h($caption) ?>" class="w-full h-52 object-cover" loading="lazy">
-            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#0F172A]/85 text-[10px] font-bold uppercase tracking-wider text-[#F59E0B] border border-white/10"><?= h($cat) ?></span>
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#1E3A5F]/90 text-[10px] font-bold uppercase tracking-wider text-[#FDE68A] border border-white/15"><?= h($cat) ?></span>
           </div>
           <figcaption class="p-5 flex-1">
             <div class="font-display font-bold text-base text-slate-900"><?= h($title) ?></div>

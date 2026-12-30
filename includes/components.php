@@ -69,7 +69,7 @@ function render_page_hero(
       <div class="absolute inset-0 hero-grid-pattern pointer-events-none" aria-hidden="true"></div>
       <?php if ($image): ?>
         <img src="<?= h(site_url($image)) ?>" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-55" loading="eager">
-        <div class="absolute inset-0 bg-gradient-to-r from-[#0B1120]/85 via-[#0F172A]/55 to-[#0F172A]/25 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#162C47]/80 via-[#1E3A5F]/50 to-[#1E3A5F]/20 pointer-events-none" aria-hidden="true"></div>
       <?php endif; ?>
 
       <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
@@ -101,12 +101,12 @@ function render_page_hero(
 
           <div class="<?= $image ? 'lg:col-span-5' : 'lg:col-span-4' ?> hidden lg:block">
             <?php if ($image): ?>
-              <div class="rounded-2xl overflow-hidden border border-white/15 bg-[#0F172A]/60 backdrop-blur-sm shadow-2xl">
+              <div class="rounded-2xl overflow-hidden border border-white/20 bg-[#1E3A5F]/55 backdrop-blur-sm shadow-2xl">
                 <div class="relative">
                   <img src="<?= h(site_url($image)) ?>" alt="<?= h($title) ?> — representative concept visual" class="w-full h-56 object-cover" loading="lazy">
-                  <div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/80 via-transparent to-transparent"></div>
-                  <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] text-slate-200">
-                    <span class="px-2.5 py-1 rounded-full bg-[#0F172A]/85 border border-white/15 font-medium">Representative Concept Visual</span>
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#162C47]/70 via-transparent to-transparent"></div>
+                  <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] text-slate-100">
+                    <span class="px-2.5 py-1 rounded-full bg-[#1E3A5F]/85 border border-white/20 font-medium">Representative Concept Visual</span>
                     <span class="font-bold uppercase tracking-wider <?= $accentColor ?>"><?= h($eyebrow) ?></span>
                   </div>
                 </div>
@@ -131,7 +131,7 @@ function render_page_hero(
       </div>
 
       <!-- Signature Amber-to-Teal Bottom Accent Line -->
-      <div class="h-1 w-full bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#0F172A]" aria-hidden="true"></div>
+      <div class="h-1 w-full bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#38BDF8]" aria-hidden="true"></div>
     </section>
     <?php
 }
@@ -154,12 +154,12 @@ function render_verified_stats(array $stats): void
     $verified = array_filter($stats, fn($s) => !empty($s['verified']));
     if (empty($verified)) return;
     ?>
-    <section class="bg-[#1E293B] text-white py-12 border-y border-slate-800">
+    <section class="bg-gradient-to-r from-[#1E3A5F] via-[#264B73] to-[#1D5464] text-white py-12 border-y border-white/15">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-4 gap-6">
         <?php foreach ($verified as $st): ?>
-          <div class="p-4 rounded-xl bg-[#273549]/60 border border-slate-700">
+          <div class="p-4 rounded-xl bg-white/[0.10] border border-white/20">
             <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#F59E0B]"><?= h((string)$st['value']) ?></div>
-            <div class="mt-1 text-xs text-slate-300"><?= h((string)$st['label']) ?></div>
+            <div class="mt-1 text-xs text-slate-100"><?= h((string)$st['label']) ?></div>
           </div>
         <?php endforeach; ?>
       </div>
@@ -170,11 +170,11 @@ function render_verified_stats(array $stats): void
 function render_cta_banner(string $title, string $subtitle, string $btnLabel, string $btnUrl, ?string $secLabel = null, ?string $secUrl = null): void
 {
     ?>
-    <section class="bg-[#0F172A] text-white py-14 sm:py-16 border-t border-slate-800">
+    <section class="bg-gradient-to-r from-[#1E3A5F] via-[#264B73] to-[#1D5464] text-white py-14 sm:py-16 border-t border-white/15">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
         <div class="max-w-2xl">
           <h2 class="font-display font-bold text-2xl sm:text-3xl leading-tight"><?= h($title) ?></h2>
-          <p class="mt-2.5 text-sm text-[#94A3B8] leading-relaxed"><?= h($subtitle) ?></p>
+          <p class="mt-2.5 text-sm text-slate-200 leading-relaxed"><?= h($subtitle) ?></p>
         </div>
         <div class="flex flex-col sm:flex-row gap-3 shrink-0">
           <a href="<?= h(site_url($btnUrl)) ?>" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#F59E0B] hover:bg-[#D97706] text-slate-950 font-bold text-sm transition min-h-[44px]"><?= h($btnLabel) ?> <span aria-hidden="true">→</span></a>

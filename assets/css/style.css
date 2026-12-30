@@ -1,15 +1,15 @@
 :root {
-  /* New Theme: Midnight Slate + Solar Amber Gold + Teal Accent */
-  --navy-primary: #0F172A;
-  --navy-deep: #0B1120;
-  --navy-secondary: #1E293B;
-  --deep-blue: #1E293B;
+  /* Light Corporate Theme: Airy Steel Blue + Solar Amber Gold + Clean Teal */
+  --navy-primary: #1E3A5F;
+  --navy-deep: #162C47;
+  --navy-secondary: #2B4C73;
+  --deep-blue: #2B4C73;
   --emerald: #F59E0B;       /* Primary signature accent: Solar Amber */
   --emerald-dark: #D97706;  /* Hover / deep amber */
   --cyan: #14B8A6;          /* Secondary accent: Clean Teal */
   --white: #F8FAFC;
   --ink: #0F172A;
-  --muted: #94A3B8;
+  --muted: #64748B;
   --light-bg: #F1F5F9;
   --border-subtle: #E2E8F0;
 }
@@ -63,37 +63,37 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 .hero-scrim {
   background:
-    radial-gradient(circle at 76% 32%, rgba(245,158,11,0.10), transparent 46%),
-    linear-gradient(96deg, rgba(11,17,32,0.86) 0%, rgba(15,23,42,0.58) 46%, rgba(11,17,32,0.18) 100%),
-    linear-gradient(180deg, rgba(11,17,32,0.38) 0%, rgba(15,23,42,0.06) 48%, rgba(11,17,32,0.84) 100%);
+    radial-gradient(circle at 76% 32%, rgba(245,158,11,0.12), transparent 48%),
+    linear-gradient(96deg, rgba(22,44,71,0.74) 0%, rgba(30,58,95,0.44) 48%, rgba(30,58,95,0.10) 100%),
+    linear-gradient(180deg, rgba(22,44,71,0.22) 0%, rgba(30,58,95,0.04) 50%, rgba(22,44,71,0.68) 100%);
 }
 
-/* Distinct sector hero backgrounds (Midnight Slate + Solar Amber / Teal variants) */
+/* Distinct sector hero backgrounds (Lighter Steel Blue + Solar Amber / Teal variants) */
 .hero-variant-corporate {
-  background: radial-gradient(circle at 85% 20%, rgba(245,158,11,0.18), transparent 45%),
-              radial-gradient(circle at 15% 85%, rgba(20,184,166,0.14), transparent 45%),
-              linear-gradient(135deg, #0B1120 0%, #1E293B 62%, #0F172A 100%);
+  background: radial-gradient(circle at 85% 20%, rgba(245,158,11,0.20), transparent 46%),
+              radial-gradient(circle at 15% 85%, rgba(20,184,166,0.18), transparent 46%),
+              linear-gradient(135deg, #1B365D 0%, #2B527A 58%, #1E4466 100%);
 }
 .hero-variant-energy {
   background: radial-gradient(circle at 80% 25%, rgba(245,158,11,0.24), transparent 50%),
-              linear-gradient(135deg, #0B1120 0%, #1C2434 55%, #0F172A 100%);
+              linear-gradient(135deg, #1C3A5E 0%, #2D5373 55%, #1E425E 100%);
 }
 .hero-variant-grid {
-  background: radial-gradient(circle at 82% 30%, rgba(20,184,166,0.24), transparent 50%),
-              linear-gradient(135deg, #0B1120 0%, #162436 55%, #0F172A 100%);
+  background: radial-gradient(circle at 82% 30%, rgba(20,184,166,0.26), transparent 50%),
+              linear-gradient(135deg, #183B54 0%, #21576E 55%, #1B415C 100%);
 }
 .hero-variant-infra {
-  background: radial-gradient(circle at 80% 20%, rgba(245,158,11,0.18), transparent 48%),
-              linear-gradient(135deg, #0B1120 0%, #1F2937 58%, #0F172A 100%);
+  background: radial-gradient(circle at 80% 20%, rgba(245,158,11,0.20), transparent 48%),
+              linear-gradient(135deg, #1F3B5C 0%, #335473 58%, #22405F 100%);
 }
 .hero-variant-tech {
-  background: radial-gradient(circle at 80% 20%, rgba(20,184,166,0.25), transparent 42%),
-              radial-gradient(circle at 20% 90%, rgba(245,158,11,0.16), transparent 42%),
-              linear-gradient(135deg, #090E1A 0%, #152036 55%, #0F172A 100%);
+  background: radial-gradient(circle at 80% 20%, rgba(20,184,166,0.26), transparent 44%),
+              radial-gradient(circle at 20% 90%, rgba(245,158,11,0.18), transparent 44%),
+              linear-gradient(135deg, #163554 0%, #214F6E 55%, #1C3E63 100%);
 }
 .hero-variant-institutional {
-  background: radial-gradient(circle at 85% 25%, rgba(148,163,184,0.18), transparent 48%),
-              linear-gradient(135deg, #0B1120 0%, #1E293B 60%, #0F172A 100%);
+  background: radial-gradient(circle at 85% 25%, rgba(186,230,253,0.16), transparent 48%),
+              linear-gradient(135deg, #1D3A5F 0%, #2C5077 60%, #1F4066 100%);
 }
 .hero-grid-pattern {
   background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),

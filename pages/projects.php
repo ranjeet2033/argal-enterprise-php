@@ -117,7 +117,7 @@ render_page_hero(
     <div class="flex flex-wrap gap-2">
       <?php foreach ($statusOptions as $st): ?>
         <a href="<?= h(site_url('/projects?status=' . urlencode($st))) ?>"
-           class="px-3.5 py-2 rounded-lg text-xs font-semibold border transition min-h-[38px] inline-flex items-center <?= ($catFilter === 'All' && strcasecmp($statusFilter, $st) === 0) ? 'bg-[#0F172A] text-white border-[#0F172A]' : 'bg-white text-slate-700 border-slate-300 hover:border-[#F59E0B]' ?>">
+           class="px-3.5 py-2 rounded-lg text-xs font-semibold border transition min-h-[38px] inline-flex items-center <?= ($catFilter === 'All' && strcasecmp($statusFilter, $st) === 0) ? 'bg-[#1E3A5F] text-white border-[#1E3A5F]' : 'bg-white text-slate-700 border-slate-300 hover:border-[#F59E0B]' ?>">
           <?= h($st) ?>
         </a>
       <?php endforeach; ?>
@@ -168,7 +168,7 @@ render_page_hero(
           <div class="font-display font-bold text-lg text-slate-900">No Approved Project Records Match These Filters</div>
           <p class="text-xs text-slate-600 max-w-xl mx-auto">No verified projects are currently published under this selection. Draft or unapproved records remain visible only inside the Admin CMS.</p>
           <div class="pt-2 flex flex-wrap justify-center gap-3">
-            <a href="<?= h(site_url('/projects')) ?>" class="px-4 py-2 rounded bg-[#0F172A] text-white text-xs font-semibold">View All Opportunities</a>
+            <a href="<?= h(site_url('/projects')) ?>" class="px-4 py-2 rounded bg-[#1E3A5F] text-white text-xs font-semibold">View All Opportunities</a>
             <a href="<?= h(site_url('/contact')) ?>" class="px-4 py-2 rounded bg-[#F59E0B] text-slate-950 text-xs font-semibold">Submit Project Enquiry</a>
           </div>
         </div>

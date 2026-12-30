@@ -63,7 +63,7 @@ render_page_hero(
   <div class="max-w-4xl mx-auto px-4 sm:px-6 space-y-6">
     <form action="<?= h(site_url('/search')) ?>" method="GET" class="flex gap-2">
       <input name="q" type="search" value="<?= h($q) ?>" placeholder="Search solar, BESS, infrastructure, tenders..." class="flex-1 px-4 py-2.5 rounded border border-slate-300 bg-white text-sm">
-      <button type="submit" class="px-6 py-2.5 rounded bg-[#0F172A] text-white font-semibold text-sm">Search</button>
+      <button type="submit" class="px-6 py-2.5 rounded bg-[#1E3A5F] text-white font-semibold text-sm">Search</button>
     </form>
 
     <?php if ($q === ''): ?>

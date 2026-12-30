@@ -120,7 +120,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
                   <p class="mt-3 text-sm text-slate-700 leading-relaxed italic"><?= h($bodyText) ?></p>
                 </div>
               <?php elseif ($bt === 'process_flow'): ?>
-                <div class="bg-[#0F172A] text-white border border-slate-800 rounded-xl p-6 sm:p-8">
+                <div class="bg-gradient-to-br from-[#1E3A5F] to-[#264D73] text-white border border-white/15 rounded-xl p-6 sm:p-8">
                   <?php render_section_heading('Lifecycle Process', (string) $sec['heading'], null, true); ?>
                   <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
                     <?php
@@ -128,10 +128,10 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
                     foreach ($steps as $idx => $step):
                         $sp = explode('|', $step, 2);
                         ?>
-                      <div class="relative p-3.5 rounded-lg bg-[#1E293B] border border-slate-700 hover:border-[#F59E0B] transition">
-                        <div class="font-display font-bold text-xs text-[#F59E0B]"><?= h($sp[0]) ?></div>
+                      <div class="relative p-3.5 rounded-lg bg-white/10 border border-white/20 hover:border-[#F59E0B] transition">
+                        <div class="font-display font-bold text-xs text-[#FDE68A]"><?= h($sp[0]) ?></div>
                         <?php if (!empty($sp[1])): ?>
-                          <p class="mt-1 text-[11px] text-[#94A3B8] leading-snug"><?= h($sp[1]) ?></p>
+                          <p class="mt-1 text-[11px] text-slate-100 leading-snug"><?= h($sp[1]) ?></p>
                         <?php endif; ?>
                       </div>
                     <?php endforeach; ?>
@@ -166,7 +166,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
           <?php endforeach; ?>
 
           <?php if ($projectFilterLink): ?>
-            <div class="bg-[#1E293B] text-white rounded-xl p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="bg-gradient-to-r from-[#1E3A5F] to-[#264D73] text-white rounded-xl p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <div>
                 <div class="text-[11px] font-bold uppercase tracking-widest text-[#F59E0B]">Relevant Portfolio Filter</div>
                 <div class="mt-1 font-display font-bold text-lg">Explore <?= h($projectFilterLink) ?> Project Opportunities</div>
@@ -209,7 +209,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
               <?php render_section_heading('Published Notices', 'Tenders, EOI, RFQ & RFP Records'); ?>
               <form method="GET" action="<?= h(site_url('/government/tenders-prequalification')) ?>" class="flex gap-2 text-xs">
                 <input name="q" value="<?= h($tQ) ?>" placeholder="Search tender title or scope..." class="flex-1 px-3 py-2 rounded border border-slate-300">
-                <button class="px-4 py-2 rounded bg-[#0F172A] text-white font-semibold">Search</button>
+                <button class="px-4 py-2 rounded bg-[#1E3A5F] text-white font-semibold">Search</button>
               </form>
               <?php if (empty($tRows)): ?>
                 <div class="p-6 rounded-lg bg-[#F1F5F9] border border-slate-200 text-center text-xs text-slate-600">
@@ -242,7 +242,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
               <?php render_section_heading('Newsroom', 'Published Press Releases & Announcements'); ?>
               <form method="GET" action="<?= h(site_url('/news-media')) ?>" class="flex gap-2 text-xs">
                 <input name="q" value="<?= h($nQ) ?>" placeholder="Search announcements..." class="flex-1 px-3 py-2 rounded border border-slate-300">
-                <button class="px-4 py-2 rounded bg-[#0F172A] text-white font-semibold">Search</button>
+                <button class="px-4 py-2 rounded bg-[#1E3A5F] text-white font-semibold">Search</button>
               </form>
               <?php if (empty($nRows)): ?>
                 <div class="p-6 rounded-lg bg-[#F1F5F9] border border-slate-200 text-center text-xs text-slate-600">
@@ -392,7 +392,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
                     <div class="font-display font-bold text-sm text-slate-900"><?= h($j['title']) ?></div>
                     <div class="text-xs text-slate-500 mt-0.5"><?= h($j['department']) ?> · <?= h($j['location_label']) ?> · <?= h($j['employment_type']) ?></div>
                   </div>
-                  <a href="<?= h(site_url('/careers/' . $j['slug'])) ?>" class="px-4 py-1.5 rounded bg-[#0F172A] text-white text-xs font-semibold whitespace-nowrap self-start sm:self-center">View &amp; Apply →</a>
+                  <a href="<?= h(site_url('/careers/' . $j['slug'])) ?>" class="px-4 py-1.5 rounded bg-[#1E3A5F] text-white text-xs font-semibold whitespace-nowrap self-start sm:self-center">View &amp; Apply →</a>
                 </div>
               <?php endforeach; endif; ?>
             </div>
@@ -416,7 +416,7 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
           <a href="<?= h(site_url($pageMeta['primary_cta']['url'])) ?>" class="mt-5 inline-flex w-full items-center justify-center py-2.5 rounded-lg bg-[#F59E0B] hover:bg-[#D97706] text-slate-950 font-bold text-xs transition min-h-[44px]"><?= h($pageMeta['primary_cta']['label']) ?> →</a>
         </div>
 
-        <div class="bg-[#0F172A] text-white rounded-xl p-6 space-y-3 text-xs border border-slate-800">
+        <div class="bg-gradient-to-br from-[#1E3A5F] to-[#264D73] text-white rounded-xl p-6 space-y-3 text-xs border border-white/15 shadow-sm">
           <div class="font-display font-bold text-sm">Institutional Enquiry</div>
           <p class="text-[#94A3B8] leading-relaxed">Connect directly with our team regarding projects, tenders, partnerships, or documentation.</p>
           <a href="mailto:<?= h($cms['companyEmail']) ?>" class="block text-[#F59E0B] font-semibold break-all"><?= h($cms['companyEmail']) ?></a>

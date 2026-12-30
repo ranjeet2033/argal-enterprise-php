@@ -1,4 +1,4 @@
-<section class="bg-[#0F172A] text-white py-20">
+<section class="bg-gradient-to-r from-[#1E3A5F] to-[#264D73] text-white py-20">
   <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
     <div class="inline-flex items-center px-3 py-1 rounded bg-white/10 border border-white/15 text-xs font-semibold text-[#F59E0B]">HTTP 404</div>
     <h1 class="mt-4 font-display font-extrabold text-3xl sm:text-5xl">Page Not Found</h1>

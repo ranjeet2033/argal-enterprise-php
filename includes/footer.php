@@ -21,20 +21,20 @@ try {
 ?>
 </main>
 
-<footer class="bg-[#0B1120] text-slate-300 relative overflow-hidden">
+<footer class="bg-[#1E3A5F] text-slate-200 relative overflow-hidden">
   <!-- Signature Amber -> Teal Top Accent Line -->
-  <div class="h-1 w-full bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#0F172A]" aria-hidden="true"></div>
-  <div class="absolute -right-32 -top-32 w-80 h-80 rounded-full bg-[#F59E0B]/[0.06] blur-3xl pointer-events-none" aria-hidden="true"></div>
-  <div class="absolute -left-32 bottom-0 w-80 h-80 rounded-full bg-[#14B8A6]/[0.06] blur-3xl pointer-events-none" aria-hidden="true"></div>
+  <div class="h-1 w-full bg-gradient-to-r from-[#F59E0B] via-[#14B8A6] to-[#38BDF8]" aria-hidden="true"></div>
+  <div class="absolute -right-32 -top-32 w-80 h-80 rounded-full bg-[#F59E0B]/[0.09] blur-3xl pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute -left-32 bottom-0 w-80 h-80 rounded-full bg-[#14B8A6]/[0.09] blur-3xl pointer-events-none" aria-hidden="true"></div>
 
   <!-- Pre-Footer Executive Strip -->
-  <div class="relative z-10 border-b border-slate-800/80 bg-[#0F172A]/60">
+  <div class="relative z-10 border-b border-white/15 bg-[#24456E]/70">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-7 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
       <div class="flex items-center gap-3.5">
         <img src="<?= h(site_url('assets/images/argal-emblem.png')) ?>" alt="Argal Renewable Energy & Infrastructure Development Pvt. Ltd. logo" class="w-12 h-12 rounded-full bg-white p-0.5 object-contain border border-[#F59E0B]/60 shrink-0 shadow-md">
         <div>
           <div class="font-display font-extrabold text-white text-sm sm:text-base tracking-wide leading-tight">Argal Renewable Energy &amp; Infrastructure Development Pvt. Ltd.</div>
-          <div class="text-[11px] text-[#94A3B8] mt-0.5">Clean Energy · Power Transmission · Civil Infrastructure · Engineering</div>
+          <div class="text-[11px] text-slate-200/90 mt-0.5">Clean Energy · Power Transmission · Civil Infrastructure · Engineering</div>
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-2.5 text-xs">
@@ -48,11 +48,11 @@ try {
   <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
     <!-- Mobile View (< 640px) -->
     <div class="sm:hidden space-y-4 text-xs">
-      <div class="p-4 rounded-xl bg-white/[0.04] border border-slate-800 space-y-2.5 leading-relaxed">
-        <p class="text-slate-300 font-medium">Green Energy · Smart Infrastructure · A Sustainable Tomorrow.</p>
-        <?php if ($footerCin !== ''): ?><div class="text-slate-300"><strong class="text-white">CIN:</strong> <?= h($footerCin) ?></div><?php endif; ?>
-        <?php if ($footerAddress !== ''): ?><div class="text-[#94A3B8]"><strong class="text-white">Regd. Office:</strong> <?= h($footerAddress) ?></div><?php endif; ?>
-        <?php if ($footerHeadOffice !== ''): ?><div class="text-[#94A3B8]"><strong class="text-white">Head Office:</strong> <?= h($footerHeadOffice) ?></div><?php endif; ?>
+      <div class="p-4 rounded-xl bg-white/[0.08] border border-white/15 space-y-2.5 leading-relaxed">
+        <p class="text-slate-100 font-medium">Green Energy · Smart Infrastructure · A Sustainable Tomorrow.</p>
+        <?php if ($footerCin !== ''): ?><div class="text-slate-200"><strong class="text-white">CIN:</strong> <?= h($footerCin) ?></div><?php endif; ?>
+        <?php if ($footerAddress !== ''): ?><div class="text-slate-200/90"><strong class="text-white">Regd. Office:</strong> <?= h($footerAddress) ?></div><?php endif; ?>
+        <?php if ($footerHeadOffice !== ''): ?><div class="text-slate-200/90"><strong class="text-white">Head Office:</strong> <?= h($footerHeadOffice) ?></div><?php endif; ?>
         <?php if ($footerPhone !== ''): ?>
           <div class="grid grid-cols-2 gap-2 pt-1.5">
             <?php foreach (array_slice(array_filter(array_map('trim', explode(',', $footerPhone))), 0, 2) as $ph): ?>
@@ -62,11 +62,11 @@ try {
         <?php endif; ?>
       </div>
 
-      <details class="mob-acc rounded-xl bg-white/[0.03] border border-slate-800">
+      <details class="mob-acc rounded-xl bg-white/[0.07] border border-white/15">
         <summary class="flex items-center justify-between px-4 py-3.5 font-display font-bold uppercase tracking-wider text-white text-[11px] cursor-pointer">
           <span>About &amp; Governance</span><span class="mob-chevron text-[#F59E0B] transition-transform">▾</span>
         </summary>
-        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-[#94A3B8]">
+        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-slate-200/90">
           <li><a href="<?= h(site_url('/about')) ?>" class="block py-1 hover:text-[#F59E0B]">About Overview</a></li>
           <li><a href="<?= h(site_url('/about/chairman-message')) ?>" class="block py-1 hover:text-[#F59E0B]">CMD Message</a></li>
           <li><a href="<?= h(site_url('/about/vision-mission-values')) ?>" class="block py-1 hover:text-[#F59E0B]">Vision &amp; Mission</a></li>
@@ -78,11 +78,11 @@ try {
         </ul>
       </details>
 
-      <details class="mob-acc rounded-xl bg-white/[0.03] border border-slate-800">
+      <details class="mob-acc rounded-xl bg-white/[0.07] border border-white/15">
         <summary class="flex items-center justify-between px-4 py-3.5 font-display font-bold uppercase tracking-wider text-white text-[11px] cursor-pointer">
           <span>Business &amp; Models</span><span class="mob-chevron text-[#F59E0B] transition-transform">▾</span>
         </summary>
-        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-[#94A3B8]">
+        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-slate-200/90">
           <li><a href="<?= h(site_url('/business')) ?>" class="block py-1 text-white font-semibold hover:text-[#F59E0B]">All Verticals</a></li>
           <li><a href="<?= h(site_url('/business/renewable-energy')) ?>" class="block py-1 hover:text-[#F59E0B]">Renewable Energy</a></li>
           <li><a href="<?= h(site_url('/business/solar-energy')) ?>" class="block py-1 hover:text-[#F59E0B]">Solar Energy</a></li>
@@ -94,11 +94,11 @@ try {
         </ul>
       </details>
 
-      <details class="mob-acc rounded-xl bg-white/[0.03] border border-slate-800">
+      <details class="mob-acc rounded-xl bg-white/[0.07] border border-white/15">
         <summary class="flex items-center justify-between px-4 py-3.5 font-display font-bold uppercase tracking-wider text-white text-[11px] cursor-pointer">
           <span>Technology &amp; Global</span><span class="mob-chevron text-[#14B8A6] transition-transform">▾</span>
         </summary>
-        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-[#94A3B8]">
+        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-slate-200/90">
           <li><a href="<?= h(site_url('/technology')) ?>" class="block py-1 hover:text-[#14B8A6]">Tech Hub</a></li>
           <li><a href="<?= h(site_url('/technology/argal-intelligence')) ?>" class="block py-1 hover:text-[#14B8A6]">Intelligence</a></li>
           <li><a href="<?= h(site_url('/technology/argal-energy-24x7')) ?>" class="block py-1 hover:text-[#14B8A6]">Energy 24x7</a></li>
@@ -108,11 +108,11 @@ try {
         </ul>
       </details>
 
-      <details class="mob-acc rounded-xl bg-white/[0.03] border border-slate-800">
+      <details class="mob-acc rounded-xl bg-white/[0.07] border border-white/15">
         <summary class="flex items-center justify-between px-4 py-3.5 font-display font-bold uppercase tracking-wider text-white text-[11px] cursor-pointer">
           <span>Institutional &amp; Portal</span><span class="mob-chevron text-[#F59E0B] transition-transform">▾</span>
         </summary>
-        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-[#94A3B8]">
+        <ul class="px-4 pb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-slate-200/90">
           <li><a href="<?= h(site_url('/projects')) ?>" class="block py-1 hover:text-[#F59E0B]">Projects</a></li>
           <li><a href="<?= h(site_url('/government-institutional')) ?>" class="block py-1 hover:text-[#F59E0B]">Gov &amp; PSU</a></li>
           <li><a href="<?= h(site_url('/government/tenders-prequalification')) ?>" class="block py-1 hover:text-[#F59E0B]">Tenders &amp; EOI</a></li>
@@ -165,7 +165,7 @@ try {
     <div>
       <h3 class="font-display font-bold uppercase tracking-wider text-white text-[11px]">About &amp; Governance</h3>
       <div class="w-7 h-0.5 bg-[#F59E0B] mt-2 mb-3.5 rounded-full"></div>
-      <ul class="space-y-2 text-[#94A3B8]">
+      <ul class="space-y-2 text-slate-200/90">
         <li><a href="<?= h(site_url('/about')) ?>" class="hover:text-[#F59E0B] transition">About Overview</a></li>
         <li><a href="<?= h(site_url('/about/chairman-message')) ?>" class="hover:text-[#F59E0B] transition">CMD Message</a></li>
         <li><a href="<?= h(site_url('/about/vision-mission-values')) ?>" class="hover:text-[#F59E0B] transition">Vision &amp; Mission</a></li>
@@ -182,7 +182,7 @@ try {
     <div>
       <h3 class="font-display font-bold uppercase tracking-wider text-white text-[11px]">Business &amp; Models</h3>
       <div class="w-7 h-0.5 bg-[#F59E0B] mt-2 mb-3.5 rounded-full"></div>
-      <ul class="space-y-2 text-[#94A3B8]">
+      <ul class="space-y-2 text-slate-200/90">
         <li><a href="<?= h(site_url('/business/renewable-energy')) ?>" class="hover:text-[#F59E0B] transition">Renewable Energy</a></li>
         <li><a href="<?= h(site_url('/business/solar-energy')) ?>" class="hover:text-[#F59E0B] transition">Solar Energy</a></li>
         <li><a href="<?= h(site_url('/business/wind-energy')) ?>" class="hover:text-[#F59E0B] transition">Wind Energy</a></li>
@@ -199,7 +199,7 @@ try {
     <div>
       <h3 class="font-display font-bold uppercase tracking-wider text-white text-[11px]">Technology &amp; Global</h3>
       <div class="w-7 h-0.5 bg-[#14B8A6] mt-2 mb-3.5 rounded-full"></div>
-      <ul class="space-y-2 text-[#94A3B8]">
+      <ul class="space-y-2 text-slate-200/90">
         <li><a href="<?= h(site_url('/technology')) ?>" class="hover:text-[#14B8A6] transition">Technology Hub</a></li>
         <li><a href="<?= h(site_url('/technology/argal-intelligence')) ?>" class="hover:text-[#14B8A6] transition">Argal Intelligence</a></li>
         <li><a href="<?= h(site_url('/technology/argal-energy-24x7')) ?>" class="hover:text-[#14B8A6] transition">Argal Energy 24x7</a></li>
@@ -215,7 +215,7 @@ try {
     <div>
       <h3 class="font-display font-bold uppercase tracking-wider text-white text-[11px]">Institutional</h3>
       <div class="w-7 h-0.5 bg-[#F59E0B] mt-2 mb-3.5 rounded-full"></div>
-      <ul class="space-y-2 text-[#94A3B8]">
+      <ul class="space-y-2 text-slate-200/90">
         <li><a href="<?= h(site_url('/projects')) ?>" class="hover:text-[#F59E0B] transition">Project Portfolio</a></li>
         <li><a href="<?= h(site_url('/government-institutional')) ?>" class="hover:text-[#F59E0B] transition">Government &amp; PSU</a></li>
         <li><a href="<?= h(site_url('/government/tenders-prequalification')) ?>" class="hover:text-[#F59E0B] transition">Tenders &amp; EOI</a></li>
@@ -232,7 +232,7 @@ try {
   </div>
 
   <!-- Bottom Legal Bar -->
-  <div class="relative z-10 border-t border-slate-800/90 bg-[#080D19]">
+  <div class="relative z-10 border-t border-white/15 bg-[#162C47]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-[11px] text-slate-400">
       <div>© <?= date('Y') ?> Argal Renewable Energy &amp; Infrastructure Development Pvt. Ltd. <?= h(t('rightsReserved')) ?></div>
       <div class="flex flex-wrap gap-x-4 gap-y-1">
