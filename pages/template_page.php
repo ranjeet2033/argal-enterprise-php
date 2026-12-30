@@ -116,8 +116,8 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
               <?php if ($bt === 'quote_message'): ?>
                 <div class="bg-white border-2 border-amber-400/60 rounded-xl p-6 sm:p-8">
                   <?php if (stripos((string) $sec['heading'], 'Anil Argal') !== false || $routeStr === '/about/chairman-message'): ?>
-                    <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-4">
-                      <img src="<?= h(site_url('assets/images/anil-argal.jpg')) ?>" alt="Anil Argal — Founder, Chairman, Managing Director & CEO" class="w-40 h-52 sm:w-56 sm:h-72 rounded-2xl object-cover object-top border-2 border-[#F59E0B] shrink-0 shadow-lg bg-slate-100" loading="lazy" decoding="async">
+                    <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4 sm:gap-5 mb-5">
+                      <img src="<?= h(site_url('assets/images/anil-argal.jpg')) ?>" alt="Anil Argal — Founder, Chairman, Managing Director & CEO" class="w-52 h-52 sm:w-64 sm:h-80 rounded-full sm:rounded-2xl object-cover object-top border-[3px] border-[#F59E0B] shrink-0 shadow-lg bg-slate-100 mx-auto sm:mx-0" loading="lazy" decoding="async">
                       <div>
                         <div class="text-[11px] font-bold uppercase tracking-widest text-amber-700">Founder · Chairman · MD &amp; CEO</div>
                         <h2 class="mt-1 font-display font-extrabold text-xl sm:text-2xl text-slate-900"><?= h((string) $sec['heading']) ?></h2>
@@ -169,16 +169,16 @@ $siblings = array_filter($allRoutes, fn($r) => $r['section'] === $pageMeta['sect
               <?php else: ?>
                 <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
                   <?php if (stripos((string) $sec['heading'], 'Anil Argal') !== false): ?>
-                    <div class="flex flex-col sm:flex-row sm:items-center gap-5 mb-4">
-                      <img src="<?= h(site_url('assets/images/anil-argal.jpg')) ?>" alt="Anil Argal — Founder, Chairman, Managing Director & CEO" class="w-40 h-52 sm:w-52 sm:h-64 rounded-2xl object-cover object-top border-2 border-[#F59E0B] shrink-0 shadow-lg bg-slate-100" loading="lazy" decoding="async">
+                    <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4 sm:gap-5 mb-5">
+                      <img src="<?= h(site_url('assets/images/anil-argal.jpg')) ?>" alt="Anil Argal — Founder, Chairman, Managing Director & CEO" class="w-52 h-52 sm:w-64 sm:h-80 rounded-full sm:rounded-2xl object-cover object-top border-[3px] border-[#F59E0B] shrink-0 shadow-lg bg-slate-100 mx-auto sm:mx-0" loading="lazy" decoding="async">
                       <div>
                         <div class="text-[11px] font-bold uppercase tracking-widest text-amber-700">Founder · Chairman · MD &amp; CEO</div>
                         <h2 class="mt-1 font-display font-extrabold text-xl sm:text-2xl text-slate-900"><?= h((string) $sec['heading']) ?></h2>
                       </div>
                     </div>
                   <?php elseif (stripos((string) $sec['heading'], 'Pinky Argal') !== false): ?>
-                    <div class="flex flex-col sm:flex-row sm:items-center gap-5 mb-4">
-                      <img src="<?= h(site_url('assets/images/director-avatar.svg')) ?>" alt="Pinky Argal — Director placeholder avatar" class="w-40 h-52 sm:w-52 sm:h-64 rounded-2xl object-cover object-top border-2 border-[#14B8A6] shrink-0 shadow-lg bg-[#1E3A5F]" loading="lazy" decoding="async">
+                    <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4 sm:gap-5 mb-5">
+                      <img src="<?= h(site_url('assets/images/director-avatar.svg')) ?>" alt="Pinky Argal — Director placeholder avatar" class="w-52 h-52 sm:w-64 sm:h-80 rounded-full sm:rounded-2xl object-cover object-top border-[3px] border-[#14B8A6] shrink-0 shadow-lg bg-[#1E3A5F] mx-auto sm:mx-0" loading="lazy" decoding="async">
                       <div>
                         <div class="text-[11px] font-bold uppercase tracking-widest text-teal-700">Director · Board of Directors</div>
                         <h2 class="mt-1 font-display font-extrabold text-xl sm:text-2xl text-slate-900"><?= h((string) $sec['heading']) ?></h2>
