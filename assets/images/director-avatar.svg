@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="Director profile avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="55%" stop-color="#264D73"/>
+      <stop offset="100%" stop-color="#1D5668"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#bg)"/>
+  <circle cx="200" cy="210" r="145" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="200" cy="210" r="112" fill="none" stroke="#14B8A6" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Hair / silhouette -->
+  <path d="M126 196 C126 128 158 96 200 96 C242 96 274 128 274 196 L282 268 C260 282 232 288 200 288 C168 288 140 282 118 268 Z" fill="#0F2640" fill-opacity="0.88"/>
+  <!-- Head -->
+  <circle cx="200" cy="176" r="46" fill="#E2E8F0"/>
+  <!-- Hair bangs frame -->
+  <path d="M154 168 C158 130 184 120 206 122 C228 124 244 140 246 168 C234 150 214 142 194 144 C174 146 162 156 154 168 Z" fill="#0F2640"/>
+  <!-- Neck -->
+  <rect x="184" y="218" width="32" height="32" rx="12" fill="#CBD5E1"/>
+  <!-- Shoulders / formal blazer -->
+  <path d="M72 480 C76 350 124 274 200 274 C276 274 324 350 328 480 Z" fill="url(#accent)"/>
+  <!-- Inner blouse V-neck -->
+  <path d="M168 276 L200 360 L232 276 Z" fill="#F8FAFC"/>
+  <!-- Subtle collar lines -->
+  <path d="M168 276 L152 346 L200 360" fill="none" stroke="#0F766E" stroke-width="4" stroke-linejoin="round" stroke-opacity="0.4"/>
+  <path d="M232 276 L248 346 L200 360" fill="none" stroke="#0F766E" stroke-width="4" stroke-linejoin="round" stroke-opacity="0.4"/>
+</svg>

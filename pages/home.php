@@ -295,42 +295,46 @@
       </a>
     </div>
 
-    <div class="grid grid-cols-2 gap-3 sm:gap-6">
+    <div class="grid grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-3 sm:gap-6">
       <!-- Anil Argal -->
-      <article class="argal-card p-3.5 sm:p-8 flex flex-col gap-3 sm:gap-5 min-w-0">
-        <div class="flex flex-col sm:flex-row sm:items-start gap-2.5 sm:gap-4">
-          <div class="w-11 h-11 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-[#1E3A5F] border-2 border-[#F59E0B] flex items-center justify-center font-display font-extrabold text-sm sm:text-xl text-[#FDE68A] shrink-0 shadow-md">AA</div>
-          <div class="min-w-0">
-            <span class="inline-block px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider">CMD · CEO</span>
-            <h3 class="mt-1.5 sm:mt-2 font-display font-extrabold text-sm sm:text-xl text-slate-900 leading-tight">Anil Argal</h3>
+      <article class="argal-card overflow-hidden flex flex-col md:flex-row min-w-0">
+        <div class="relative w-full h-44 sm:h-52 md:w-56 md:h-auto lg:w-52 shrink-0 bg-slate-200 overflow-hidden border-b-[3px] md:border-b-0 md:border-r-[3px] border-[#F59E0B]">
+          <img src="<?= h(site_url('assets/images/anil-argal.jpg')) ?>" alt="Anil Argal — Founder, Chairman, Managing Director & CEO" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+          <span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-[#1E3A5F]/90 backdrop-blur-sm text-[#FDE68A] border border-[#F59E0B]/60 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider">CMD · CEO</span>
+        </div>
+        <div class="p-3.5 sm:p-5 lg:p-6 flex-1 flex flex-col gap-2 sm:gap-3 min-w-0">
+          <div>
+            <h3 class="font-display font-extrabold text-sm sm:text-xl text-slate-900 leading-tight">Anil Argal</h3>
             <div class="text-[10px] sm:text-xs text-slate-500 mt-0.5 leading-snug">Founder, Chairman, MD &amp; CEO</div>
           </div>
-        </div>
-        <p class="text-[11px] sm:text-sm text-slate-600 leading-relaxed flex-1 line-clamp-4 sm:line-clamp-none">
-          Entrepreneur and renewable energy leader with approximately 12 years of experience across solar EPC, project execution, business development, and infrastructure. Holds a B.Tech in Civil Engineering and an MBA with specialization in Sustainability and Renewable Energy.
-        </p>
-        <div class="pt-2.5 sm:pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-3 text-[10px] sm:text-xs">
-          <span class="hidden sm:inline text-slate-500">B.Tech (Civil) · MBA (Sustainability &amp; RE)</span>
-          <a href="<?= h(site_url('/about/chairman-message')) ?>" class="font-bold text-amber-700 hover:underline">Read Message →</a>
+          <p class="text-[11px] sm:text-xs lg:text-sm text-slate-600 leading-relaxed flex-1 line-clamp-3 md:line-clamp-none">
+            Entrepreneur and renewable energy leader with approximately 12 years of experience across solar EPC, project execution, business development, and infrastructure. Holds a B.Tech in Civil Engineering and an MBA with specialization in Sustainability and Renewable Energy.
+          </p>
+          <div class="pt-2.5 sm:pt-3.5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-2 text-[10px] sm:text-xs">
+            <span class="hidden md:inline text-slate-500">B.Tech (Civil) · MBA (RE)</span>
+            <a href="<?= h(site_url('/about/chairman-message')) ?>" class="font-bold text-amber-700 hover:underline whitespace-nowrap">Read Message →</a>
+          </div>
         </div>
       </article>
 
       <!-- Pinky Argal -->
-      <article class="argal-card p-3.5 sm:p-8 flex flex-col gap-3 sm:gap-5 min-w-0">
-        <div class="flex flex-col sm:flex-row sm:items-start gap-2.5 sm:gap-4">
-          <div class="w-11 h-11 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-[#1E3A5F] border-2 border-[#14B8A6] flex items-center justify-center font-display font-extrabold text-sm sm:text-xl text-[#5EEAD4] shrink-0 shadow-md">PA</div>
-          <div class="min-w-0">
-            <span class="inline-block px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider">Director</span>
-            <h3 class="mt-1.5 sm:mt-2 font-display font-extrabold text-sm sm:text-xl text-slate-900 leading-tight">Pinky Argal</h3>
+      <article class="argal-card overflow-hidden flex flex-col md:flex-row min-w-0">
+        <div class="relative w-full h-44 sm:h-52 md:w-56 md:h-auto lg:w-52 shrink-0 bg-[#1E3A5F] overflow-hidden border-b-[3px] md:border-b-0 md:border-r-[3px] border-[#14B8A6]">
+          <img src="<?= h(site_url('assets/images/director-avatar.svg')) ?>" alt="Pinky Argal — Director placeholder avatar" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+          <span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-[#1E3A5F]/90 backdrop-blur-sm text-[#5EEAD4] border border-[#14B8A6]/60 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider">Director</span>
+        </div>
+        <div class="p-3.5 sm:p-5 lg:p-6 flex-1 flex flex-col gap-2 sm:gap-3 min-w-0">
+          <div>
+            <h3 class="font-display font-extrabold text-sm sm:text-xl text-slate-900 leading-tight">Pinky Argal</h3>
             <div class="text-[10px] sm:text-xs text-slate-500 mt-0.5 leading-snug">Director – Board of Directors</div>
           </div>
-        </div>
-        <p class="text-[11px] sm:text-sm text-slate-600 leading-relaxed flex-1 line-clamp-4 sm:line-clamp-none">
-          Serves as a Director on the Board of Argal Renewable Energy &amp; Infrastructure Development Pvt. Ltd., contributing to corporate governance, long-term vision, organizational development, and strategic business growth.
-        </p>
-        <div class="pt-2.5 sm:pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-3 text-[10px] sm:text-xs">
-          <span class="hidden sm:inline text-slate-500">Corporate Governance &amp; Strategy</span>
-          <a href="<?= h(site_url('/about/board-leadership')) ?>" class="font-bold text-teal-700 hover:underline">View Profile →</a>
+          <p class="text-[11px] sm:text-xs lg:text-sm text-slate-600 leading-relaxed flex-1 line-clamp-3 md:line-clamp-none">
+            Serves as a Director on the Board of Argal Renewable Energy &amp; Infrastructure Development Pvt. Ltd., contributing to corporate governance, long-term vision, organizational development, and strategic business growth.
+          </p>
+          <div class="pt-2.5 sm:pt-3.5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-2 text-[10px] sm:text-xs">
+            <span class="hidden md:inline text-slate-500">Governance &amp; Strategy</span>
+            <a href="<?= h(site_url('/about/board-leadership')) ?>" class="font-bold text-teal-700 hover:underline whitespace-nowrap">View Profile →</a>
+          </div>
         </div>
       </article>
     </div>
