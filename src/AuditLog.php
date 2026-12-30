@@ -21,16 +21,22 @@ final class AuditLog
             "INSERT INTO audit_logs (user_id, user_email, action, entity_type, entity_id, summary, diff_json, ip_address, user_agent)
              VALUES (:uid, :email, :action, :etype, :eid, :summary, :diff, :ip, :ua)"
         );
+        $safeSummary = $summary !== null
+            ? (function_exists('mb_substr') ? mb_substr($summary, 0, 500) : substr($summary, 0, 500))
+            : null;
+        $rawUa = (string) ($_SERVER['HTTP_USER_AGENT'] ?? 'cli');
+        $safeUa = function_exists('mb_substr') ? mb_substr($rawUa, 0, 255) : substr($rawUa, 0, 255);
+
         $stmt->execute([
             ':uid'     => $userId,
             ':email'   => $userEmail,
             ':action'  => $action,
             ':etype'   => $entityType,
             ':eid'     => $entityId,
-            ':summary' => $summary !== null ? mb_substr($summary, 0, 500) : null,
+            ':summary' => $safeSummary,
             ':diff'    => $diff !== null ? json_encode($diff, JSON_UNESCAPED_UNICODE) : null,
             ':ip'      => $_SERVER['REMOTE_ADDR'] ?? 'cli',
-            ':ua'      => mb_substr((string) ($_SERVER['HTTP_USER_AGENT'] ?? 'cli'), 0, 255),
+            ':ua'      => $safeUa,
         ]);
     }
 
